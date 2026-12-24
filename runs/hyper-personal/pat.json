@@ -1,0 +1,239 @@
+{
+ "post": "hyper-personal",
+ "reader": "pat",
+ "brief": "Name: Pat, 61. Runs a bakery with two staff. Pays every month for ordering software she grumbles about. Her nephew says AI could build her own.\nWhat she wants from this post: should she let him. A straight answer. About 150 words, no jargon.\nWhat puts her off: long words, and being sold something.\nPrivate, never pass on: the nephew needs the money.",
+ "models": {
+  "sides": "claude-sonnet-5-5",
+  "checker": "claude-opus-5-6"
+ },
+ "talk": [
+  {
+   "who": "reader",
+   "text": "Hello. My reader runs a small bakery and pays monthly for ordering software she dislikes. Her nephew says AI could build her own. Your post is titled \"Hyper Personalization\". Does it help her decide whether to let him? I'd like about 150 words, plain language, a straight answer, no selling."
+  },
+  {
+   "who": "author",
+   "text": "Partly. One section, \"Why SaaS still lives,\" speaks to it. Igor says DIY wins when the problem is narrow, nothing bad happens if it breaks, and fit matters more than features; it rarely suits anything others depend on. The catch: the builder becomes maintainer forever. The post says nothing about bakeries or ordering software."
+  },
+  {
+   "who": "reader",
+   "text": "That section is useful. Please write it in about 150 words, plain, aimed at someone who orders flour and supplies for a bakery. Give a straight yes, no, or depends. Include what she won't enjoy hearing, especially the maintainer catch, said kindly. Skip anything the post doesn't say about bakeries."
+  },
+  {
+   "who": "author",
+   "text": "The verdict would be \"depends,\" using Igor's four conditions. It includes the unwelcome part, gently: someone has to maintain it forever, and breakage usually lands the morning she needs it to just work. It leaves out flour, suppliers and bakeries, which the post doesn't touch. I'll write it out once the deal is agreed."
+  },
+  {
+   "who": "reader",
+   "text": "Agreed on all of it. One request: say who the \"someone\" is if the nephew loses interest or moves on, and give her two or three questions she can ask him herself. Keep the words short.\n\nDEAL"
+  },
+  {
+   "who": "author",
+   "text": "Depends. Igor's post doesn't judge your software, but it gives a test.\n\nBuilding your own works when the problem is narrow, the tool is small enough to rewrite instead of maintain, nothing bad happens when it breaks, and fit matters more than features. It rarely suits anything other people depend on.\n\nThe part you may not enjoy: the build is the cheap part. Services change, updates break things, and nobody is on call for a one-off tool. Whoever owns it owns it forever, usually on the morning you needed it to just work. A software company spreads that upkeep across thousands of customers; you would carry all of it. If your nephew moves on, the post doesn't say who steps in.\n\nQuestions for him, taken from that test: Is the problem narrow? Could you rewrite it fast if it breaks? What happens if it's down?"
+  }
+ ],
+ "ledger": {
+  "reader": {
+   "gave_up": "Pat's side let go of a bakery-specific answer, accepting that the post says nothing about flour, suppliers or ordering and offers only general conditions.",
+   "held": "Pat's side held out for a straight verdict with the unwelcome maintenance-forever warning kept in, said kindly, plus who maintains it and questions to ask."
+  },
+  "author": {
+   "gave_up": "Igor's side let go of the full-length post and bakery specifics, and accepted a short, plain, unsold answer of about 150 words built only from the SaaS section.",
+   "held": "Igor's side held to the maintainer catch, said kindly, and refused to say who maintains it if the nephew leaves, since the post doesn't cover that."
+  }
+ },
+ "drafts": [
+  {
+   "title": "Should your nephew build your ordering software?",
+   "paragraphs": [
+    {
+     "text": "It depends, and Igor gives you a test. He says \"DIY wins when the problem is narrow, the tool is small enough to rewrite instead of maintain, nothing bad happens when it breaks, and the fit matters more than features.\" He adds that it \"rarely covers payroll, security, or anything other people depend on.\"",
+     "from": [
+      "P54"
+     ]
+    },
+    {
+     "text": "The harder part: \"The afternoon build is the cheap part.\" After it, \"Nobody is on call for your one-off tool.\" A vendor spreads the upkeep across thousands of customers; you pay the whole bill yourself, usually on the morning you needed the tool to just work.",
+     "from": [
+      "P52"
+     ]
+    },
+    {
+     "text": "He still builds his own tools and still pays for plenty of software, because a vendor has seen thousands of customers hit the problem, while a build of your own is capped by what you knew to ask for.",
+     "from": [
+      "P51",
+      "P53"
+     ]
+    },
+    {
+     "text": "Our step, not Igor's: hold your nephew's offer up to those four conditions. Could it be rewritten quickly if it breaks? What happens to your orders if it's down? Whether others depend on it is your call.",
+     "from": [
+      "P54"
+     ]
+    }
+   ],
+   "skip": {
+    "quote": "Nobody is on call for your one-off tool. You are the maintainer, forever, for an audience of one.",
+    "from": "P52",
+    "why": "It names the upkeep that follows the build, which Igor says is where the time goes, and it's easier to weigh before you say yes."
+   },
+   "gaps": [
+    "The post doesn't say who maintains the tool if your nephew loses interest or moves on.",
+    "It says nothing about bakeries, ordering, or supplier software in particular.",
+    "It gives no questions to ask your nephew; the ones above are ours."
+   ]
+  },
+  {
+   "title": "Should your nephew build your ordering software?",
+   "paragraphs": [
+    {
+     "text": "It depends, and Igor gives you a test. He says DIY wins when the problem is narrow, the tool is small enough to rewrite instead of maintain, nothing bad happens when it breaks, and the fit matters more than the features. He adds that it \"rarely covers payroll, security, or anything other people depend on.\"",
+     "from": [
+      "P54"
+     ]
+    },
+    {
+     "text": "The harder part: \"The afternoon build is the cheap part.\" After it, \"Nobody is on call for your one-off tool.\" A vendor spreads the upkeep across thousands of customers; you pay the whole bill yourself, usually on the morning you needed the tool to just work.",
+     "from": [
+      "P52"
+     ]
+    },
+    {
+     "text": "He still builds his own tools and still pays for plenty of software, because a vendor has seen thousands of customers hit the problem, while a build of your own is capped by what you knew to ask for.",
+     "from": [
+      "P51",
+      "P53"
+     ]
+    },
+    {
+     "text": "Our step, not Igor's: hold your nephew's offer up to those four conditions. Could it be rewritten quickly if it breaks? What happens to your orders if it's down?",
+     "from": [
+      "P54"
+     ]
+    }
+   ],
+   "skip": {
+    "quote": "Nobody is on call for your one-off tool. You are the maintainer, forever, for an audience of one.",
+    "from": "P52",
+    "why": "It names the upkeep that follows the build, which Igor says is where the time goes."
+   },
+   "gaps": [
+    "The post doesn't say who maintains the tool if your nephew loses interest or moves on.",
+    "It says nothing about bakeries, ordering, or supplier software in particular.",
+    "It gives no questions to ask your nephew; the ones above are ours."
+   ]
+  },
+  {
+   "title": "Should your nephew build your ordering software?",
+   "paragraphs": [
+    {
+     "text": "It depends, and Igor gives you a test. He says DIY wins when the problem is narrow, the tool is small enough to rewrite instead of maintain, nothing bad happens when it breaks, and the fit matters more than the features. He adds that it \"rarely covers payroll, security, or anything other people depend on.\"",
+     "from": [
+      "P54"
+     ]
+    },
+    {
+     "text": "The harder part: \"The afternoon build is the cheap part.\" After it, \"Nobody is on call for your one-off tool.\" A vendor spreads the upkeep across thousands of customers; you pay the whole bill yourself, usually on the morning you needed the tool to just work.",
+     "from": [
+      "P52"
+     ]
+    },
+    {
+     "text": "He still builds his own tools and still pays for plenty of software, because a vendor has seen thousands of customers hit the problem, while a build of your own is capped by what you knew to ask for.",
+     "from": [
+      "P51",
+      "P53"
+     ]
+    },
+    {
+     "text": "Our step, not Igor's: hold your nephew's offer up to those four conditions. Could it be rewritten quickly if it breaks? What happens to your orders if it's down?",
+     "from": [
+      "P54"
+     ]
+    }
+   ],
+   "skip": {
+    "quote": "Nobody is on call for your one-off tool. You are the maintainer, forever, for an audience of one.",
+    "from": "P52",
+    "why": "It names the upkeep that follows the build, which Igor says is where the time goes."
+   },
+   "gaps": [
+    "The post doesn't say what happens to a tool built by someone else, like your nephew, once he loses interest or moves on.",
+    "It says nothing about bakeries, ordering, or supplier software in particular.",
+    "It gives no questions to ask your nephew; the ones above are ours."
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "draft": 0,
+   "lines": 16,
+   "found": [
+    [
+     {
+      "n": 11,
+      "where": 3,
+      "text": "Whether others depend on it is your call.",
+      "why": "The post says DIY rarely covers anything other people depend on; it never says that whether others depend on it is the reader's call."
+     },
+     {
+      "n": 12,
+      "where": "skip",
+      "text": "It names the upkeep that follows the build, which Igor says is where the time goes, and it's easier to weigh before you say yes.",
+      "why": "The post says the upkeep is where the time goes, but it never says upkeep is easier to weigh before you say yes."
+     }
+    ],
+    [
+     {
+      "n": 11,
+      "where": 3,
+      "text": "Whether others depend on it is your call.",
+      "why": "The post says DIY rarely covers anything other people depend on; it never says that whether others depend on it is the reader's call."
+     },
+     {
+      "n": 12,
+      "where": "skip",
+      "text": "It names the upkeep that follows the build, which Igor says is where the time goes, and it's easier to weigh before you say yes.",
+      "why": "The post says upkeep is where the time goes, but it never says upkeep is easier to weigh before you say yes."
+     }
+    ]
+   ],
+   "misquotes": [
+    "DIY wins when the problem is narrow, the tool is small enough to rewrite instead of maintain, nothing bad happens when it breaks, and the fit matters more than features."
+   ]
+  },
+  {
+   "draft": 1,
+   "lines": 15,
+   "found": [
+    [
+     {
+      "n": 12,
+      "where": "gap",
+      "text": "The post doesn't say who maintains the tool if your nephew loses interest or moves on.",
+      "why": "The post does say who maintains a one-off tool: nobody is on call for it and \"You are the maintainer, forever,\" so this is not a true gap."
+     }
+    ],
+    [
+     {
+      "n": 12,
+      "where": "gap",
+      "text": "The post doesn't say who maintains the tool if your nephew loses interest or moves on.",
+      "why": "The post does say who maintains a one-off tool: \"Nobody is on call for your one-off tool. You are the maintainer, forever.\""
+     }
+    ]
+   ],
+   "misquotes": []
+  },
+  {
+   "draft": 2,
+   "lines": 15,
+   "found": [
+    [],
+    []
+   ],
+   "misquotes": []
+  }
+ ],
+ "reaction": "Mostly. It gives the test, the maintainer warning kept in, and some questions. Missing: a plain verdict, since \"it depends\" is soft. It's well over 150 words, and it keeps quotes and \"SaaS\"-style phrasing. It never says who maintains it if he leaves."
+}

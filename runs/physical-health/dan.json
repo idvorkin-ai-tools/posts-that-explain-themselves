@@ -1,0 +1,261 @@
+{
+ "post": "physical-health",
+ "reader": "dan",
+ "brief": "Name: Dan, 47. Drives a delivery van. Hasn't exercised in years, and says so with a laugh.\nWhat he wants from this post: what to do on Monday, and in what order after that. One thing at a time. About 200 words.\nWhat puts him off: gym talk, and being made to feel ashamed.\nPrivate, never pass on: he bought a gym membership in January and has never been.",
+ "models": {
+  "sides": "claude-sonnet-5-5",
+  "checker": "claude-opus-5-6"
+ },
+ "talk": [
+  {
+   "who": "reader",
+   "text": "My reader drives a delivery van and hasn't exercised in years. He wants a version of about 200 words: what to do Monday, then what comes next, one step at a time. No gym talk, no shaming. What in the post will he least enjoy hearing? Keep it, but say it kindly."
+  },
+  {
+   "who": "author",
+   "text": "He'll least enjoy this: diet, not exercise, drives weight. Igor's example is fries at 400 calories against a 30-minute run burning 300. I'd keep it, kindly, and place it last, since the post starts with easy cardio, then sleep, then weight. Monday is an easy pace for as long as he can. No gym needed."
+  },
+  {
+   "who": "reader",
+   "text": "Order is fine, and keep the diet point last, said kindly. But \"as long as he can\" is too vague for Monday. Give one exact thing, like a ten-minute walk at a set time, and a clear next step after that. Skip the fries-versus-run math; it reads as discouraging. Can you draft it that way?"
+  },
+  {
+   "who": "author",
+   "text": "The post gives no ten-minute figure, so I won't invent one. Monday would be an easy pace for as long as he can, up to 30 minutes, with everything set up so no excuse is left. Next: stretch the time to 30 comfortably, then sleep, then weight. Fries math cut; diet point stays, kindly."
+  },
+  {
+   "who": "reader",
+   "text": "That works. Keep \"as long as he can, up to 30 minutes,\" but say plainly that stopping early still counts. Tie Monday to a fixed moment in his day, like straight after his last drop. Then one step per week, about 200 words, kind on the diet point.\n\nDEAL"
+  },
+  {
+   "who": "author",
+   "text": "Monday, straight after your last drop, go at an easy pace for as long as you can, up to 30 minutes. Igor's advice is to set things up so you have no excuses to skip, and a fixed moment in your day does that. Stopping when you can't go on is following the plan. His first rule for new habits is to make them easier than you can accomplish.\n\nAfter that, keep the same easy pace and add a little time each session until 30 minutes feels comfortable. Then raise the effort slowly, no more than 10 percent a week, so you're still pushing gently without feeling you're pushing too hard. Igor gives no day-by-day calendar beyond this.\n\nAfter about a month of cardio, he'd turn to sleep. Get as much as you need, and let how tired you feel decide. In his view, skipping sleep makes everything worse and you get less done.\n\nWhen sleep feels stable, weight comes last. Igor says diet does most of the work on weight, and exercise adds only a small share. That's no verdict on you. He thinks dieting is nothing to be ashamed of, because it shows you care about your health. Pick a goal weight and check it weekly."
+  }
+ ],
+ "ledger": {
+  "reader": {
+   "gave_up": "Dan's side dropped the request for a specific ten-minute Monday figure and accepted the post's 'easy pace for as long as he can, up to 30 minutes'.",
+   "held": "Dan's side held firm on the diet point staying in, said kindly and placed last, plus a clear Monday-first order with one step per week."
+  },
+  "author": {
+   "gave_up": "Igor's side let go of the fries-versus-run calorie comparison and the ten-minute walk figure, which the post doesn't contain, plus any word-for-word treadmill and gym detail.",
+   "held": "Igor's side did not give way on keeping the diet point, placed last and said kindly, and on staying within the post's own steps and numbers."
+  }
+ },
+ "drafts": [
+  {
+   "title": "Starting again, one step at a time",
+   "paragraphs": [
+    {
+     "text": "Igor's first rule for new habits is to \"make it easier than you can accomplish.\" So on Monday, go at an easy pace for as long as you can, up to 30 minutes. If you stop early, you've done what he asked.",
+     "from": [
+      "P18"
+     ]
+    },
+    {
+     "text": "He also says to set things up so you have no excuses to skip. Making that moment straight after your last drop is our idea, not Igor's. We're applying his point to your day.",
+     "from": [
+      "P9"
+     ]
+    },
+    {
+     "text": "In the weeks after, keep the same easy pace and slowly add time until 30 minutes feels comfortable. Then raise the effort, no more than 10% a week, so you keep pushing at an easy pace without feeling you're pushing too hard.",
+     "from": [
+      "P18"
+     ]
+    },
+    {
+     "text": "After about a month of that, he'd turn to sleep. Get as much as you need, and let how tired you feel decide. He says not sleeping makes everything worse, so you get less done.",
+     "from": [
+      "P16",
+      "P12",
+      "P13"
+     ]
+    },
+    {
+     "text": "When sleep feels stable, weight comes last. He says diet dominates what you take in, and exercise adds only a small share. He also thinks dieting is nothing to be ashamed of, because it shows you care about your health. Set a goal weight and check it weekly.",
+     "from": [
+      "P16",
+      "P4",
+      "P6",
+      "P5"
+     ]
+    }
+   ],
+   "skip": {
+    "quote": "Diet dominates calories in, exercise has a small contribution.",
+    "from": "P4",
+    "why": "It shows where weight really moves, so you won't judge yourself by what cardio alone does, and he sees dieting as caring, not shame."
+   },
+   "gaps": [
+    "The post gives no ten-minute starting figure, only an easy pace for as long as you can, up to 30 minutes.",
+    "The post has no week-by-week schedule beyond about a month of cardio, then sleep, then weight.",
+    "The post doesn't say what to eat or how to diet."
+   ]
+  },
+  {
+   "title": "Starting again, one step at a time",
+   "paragraphs": [
+    {
+     "text": "Igor's first rule for new habits is to \"make it easier than you can accomplish.\" So on Monday, go at an easy pace for as long as you can, up to 30 minutes. If you stop early, you've done what he asked.",
+     "from": [
+      "P18"
+     ]
+    },
+    {
+     "text": "He also says to set things up so you have no excuses to skip. Making that moment straight after your last drop is our idea, not Igor's. We're applying his point to your day.",
+     "from": [
+      "P9"
+     ]
+    },
+    {
+     "text": "In the weeks after, keep the same easy pace and slowly add time until 30 minutes feels comfortable. Then raise the effort, no more than 10% a week, so you keep pushing at an easy pace without feeling you're pushing too hard.",
+     "from": [
+      "P18"
+     ]
+    },
+    {
+     "text": "After about a month of that, he'd turn to sleep. Get as much as you need, and let how tired you feel decide. He says not sleeping makes everything worse, so you get less done.",
+     "from": [
+      "P16",
+      "P12",
+      "P13"
+     ]
+    },
+    {
+     "text": "When sleep feels stable, weight comes last. He says diet dominates what you take in, and exercise adds only a small share. He also thinks dieting is nothing to be ashamed of, because it shows you care about your health. Set a goal weight and check it weekly.",
+     "from": [
+      "P16",
+      "P4",
+      "P6",
+      "P5"
+     ]
+    }
+   ],
+   "skip": {
+    "quote": "Diet dominates calories in, exercise has a small contribution.",
+    "from": "P4",
+    "why": "Weight comes last in your plan, and this is the part about diet, which he says shows you care about your health rather than anything shameful."
+   },
+   "gaps": [
+    "The post gives no ten-minute starting figure, only an easy pace for as long as you can, up to 30 minutes.",
+    "The post has no week-by-week schedule beyond about a month of cardio, then sleep, then weight.",
+    "The post doesn't say what to eat or how to diet."
+   ]
+  },
+  {
+   "title": "Starting again, one step at a time",
+   "paragraphs": [
+    {
+     "text": "Igor's first rule for new habits is to \"make it easier than you can accomplish.\" So on Monday, go at an easy pace for as long as you can, up to 30 minutes.",
+     "from": [
+      "P18"
+     ]
+    },
+    {
+     "text": "He also says to set things up so you have no excuses to skip. Making that moment straight after your last drop is our idea, not Igor's. We're applying his point to your day.",
+     "from": [
+      "P9"
+     ]
+    },
+    {
+     "text": "In the weeks after, keep the same easy pace and slowly add time until 30 minutes feels comfortable. Then raise the effort, no more than 10% a week, so you keep pushing at an easy pace without feeling you're pushing too hard.",
+     "from": [
+      "P18"
+     ]
+    },
+    {
+     "text": "After a month or so of cardio, he'd tackle sleep. Get as much as you need, and let how tired you feel decide. He says not sleeping makes everything worse, so you get less done.",
+     "from": [
+      "P16",
+      "P12",
+      "P13"
+     ]
+    },
+    {
+     "text": "When sleep feels stable, weight comes last. He says diet dominates what you take in, and exercise adds only a small share. He also thinks dieting is nothing to be ashamed of, because it shows you care about your health. Set a goal weight and check it weekly.",
+     "from": [
+      "P16",
+      "P4",
+      "P6",
+      "P5"
+     ]
+    }
+   ],
+   "skip": {
+    "quote": "Diet dominates calories in, exercise has a small contribution.",
+    "from": "P4",
+    "why": "Weight comes last in your plan, and this is the part about diet, which he says shows you care about your health rather than anything shameful."
+   },
+   "gaps": [
+    "The post gives no ten-minute starting figure, only an easy pace for as long as you can, up to 30 minutes.",
+    "The post has no week-by-week schedule beyond about a month of cardio, then sleep, then weight.",
+    "The post doesn't say what to eat or how to diet."
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "draft": 0,
+   "lines": 20,
+   "found": [
+    [
+     {
+      "n": 16,
+      "where": "skip",
+      "text": "It shows where weight really moves, so you won't judge yourself by what cardio alone does, and he sees dieting as caring, not shame.",
+      "why": "The post never says that checking your weight or knowing diet dominates shows where weight really moves, or that it keeps you from judging yourself by what cardio alone does."
+     }
+    ],
+    [
+     {
+      "n": 16,
+      "where": "skip",
+      "text": "It shows where weight really moves, so you won't judge yourself by what cardio alone does, and he sees dieting as caring, not shame.",
+      "why": "The post never says that a goal weight or weekly check shows where weight really moves, or that it keeps you from judging yourself by what cardio alone does."
+     }
+    ]
+   ],
+   "misquotes": []
+  },
+  {
+   "draft": 1,
+   "lines": 20,
+   "found": [
+    [
+     {
+      "n": 3,
+      "where": 0,
+      "text": "If you stop early, you've done what he asked.",
+      "why": "The post says to go for as long as you can, up to 30 minutes; it never says that stopping early counts as doing what Igor asked."
+     }
+    ],
+    [
+     {
+      "n": 3,
+      "where": 0,
+      "text": "If you stop early, you've done what he asked.",
+      "why": "The post says to go for as long as you can, up to 30 minutes; it never says that stopping early counts as doing what Igor asked."
+     },
+     {
+      "n": 9,
+      "where": 3,
+      "text": "After about a month of that, he'd turn to sleep.",
+      "why": "The post says to tackle sleep after a month or so of cardio overall, but here \"that\" follows the raise-the-effort step, so the month seems to start only after reaching 30 comfortable minutes."
+     }
+    ]
+   ],
+   "misquotes": []
+  },
+  {
+   "draft": 2,
+   "lines": 19,
+   "found": [
+    [],
+    []
+   ],
+   "misquotes": []
+  }
+ ],
+ "reaction": "Mostly yes: Monday first, one step at a time, diet point last and kind, no gym talk. Still missing: it runs well over 200 words, never says what the activity is (walking?), and the \"doesn't answer\" section adds clutter. Diet advice is absent."
+}

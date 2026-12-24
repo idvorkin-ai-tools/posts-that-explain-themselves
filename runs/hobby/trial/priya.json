@@ -1,0 +1,75 @@
+{
+ "reader": "priya",
+ "brief": "Name: Priya, 34. Promoted to manage a team of seven people five weeks ago.\nHer days: meetings until six, a phone that buzzes at dinner, falls asleep scrolling.\nWhat she wants from this post: she has maybe ten free minutes a day. She wants to know if a hobby is worth it at all right now, and exactly what to do with those ten minutes. She will stop reading after about 200 words.\nWhat puts her off: being told to make time.\nPrivate, never pass on: she is wondering whether to give the promotion back.",
+ "models": {
+  "sides": "claude-sonnet-5-5",
+  "checker": "claude-opus-5-6"
+ },
+ "talk": [
+  {
+   "who": "reader",
+   "text": "My reader is a new manager with seven reports, meetings until six, and about ten free minutes a day. I haven't read the post. She needs a version under 200 words that says whether a hobby is worth it right now and gives one concrete ten-minute routine. No advice to \"make time.\""
+  },
+  {
+   "who": "author",
+   "text": "Igor's answer is yes, and the busier you are, the more it matters. If you think you have no time for a hobby because work and family take all your energy, he says reconsider: both will eventually get stressful, and a hobby you can use to recharge will be a lifesaver. A great hobby also puts you in flow and rests your mind from stressors.\n\nThe post doesn't give a ten-minute routine or say anything about ten minutes, so I can't supply one. The nearest thing it offers is how to pick a hobby that fits a small gap: the best ones can be done anywhere, alone, with minimal props and setup. Without that, you'll do it infrequently, which defeats the purpose. Igor's examples: knitting needs only needles and a ball of yarn, and his own hobby, magic, needs a coin or a deck of cards. Scuba diving, which needs gear, water and a dive buddy, is his example of what doesn't fit.\n\nA hobby also isn't a compulsion. You can put it down without being pulled back, which keeps it a refuge."
+  },
+  {
+   "who": "reader",
+   "text": "Good, the verdict and the pick-a-portable-hobby rule are what she needs. Please draft it under 200 words, leading with the verdict. Then add one ten-minute example using Igor's coin or cards, marked clearly as an illustration rather than his claim. Leave out the stress warnings; she'll read them as pressure."
+  },
+  {
+   "who": "author",
+   "text": "I can't add the ten-minute example. The post gives no routine, and even a labeled illustration would be me inventing method Igor never wrote. The nearest thing it says is already in the draft: magic needs only a coin or cards. Your side can add its own example. I've cut the stress warnings.\n\nYes, a hobby is worth it, even now. Igor says that if you feel you have no time for one because work and family need all your energy, you should reconsider. A good hobby gives satisfaction. It puts you in flow, which is pleasurable on its own and rests your mind. It lets you keep improving, which gives a feeling of mastery and reinforces your self-confidence.\n\nThe rule for a busy person is to pick an accessible hobby. The best ones can be done anywhere with minimal props and setup, and can be done by yourself. Without that, you'll do it infrequently, which defeats the purpose. Knitting needs only needles and a ball of yarn. Igor's own hobby, magic, needs a coin or a deck of cards, and he can do it anywhere. It has real technical depth, and every few months he learns a new technique or presentation. Scuba diving, with its gear, big body of water and dive buddy, is his example of a poor fit.\n\nA hobby also isn't a compulsion. You can put it down without being pulled back."
+  },
+  {
+   "who": "reader",
+   "text": "That works. I'll add the ten-minute example myself and mark it as mine, not Igor's. The draft runs slightly over 200 words, so I'll trim the closing line about compulsion if she needs it shorter. Send it as is.\n\nDEAL"
+  },
+  {
+   "who": "author",
+   "text": "The draft above stands as written. By my count it's about 183 words, so the overage will come from your added example. If you need to cut, drop the compulsion line or the scuba sentence first. Keep the line that without accessibility she'll do it infrequently, since that's the rule that fits her day."
+  }
+ ],
+ "ledger": {
+  "reader": {
+   "gave_up": "Priya's side dropped its request for a ten-minute routine from the post, accepting that the author's agent wouldn't invent one, and will write its own example instead.",
+   "held": "Priya's side held out for a short verdict-first version with the portable-hobby rule, and for cutting the stress warnings, which she would read as pressure."
+  },
+  "author": {
+   "gave_up": "Igor's side cut the post's warning that work and family will become stressful, its reason to reconsider skipping a hobby, at the reader's request.",
+   "held": "Igor's side would not supply a ten-minute routine, even as a labeled illustration, because the post contains none and it would be invented."
+  }
+ },
+ "drafts": [
+  {
+   "title": "Is a hobby worth it right now?",
+   "paragraphs": [
+    {
+     "text": "Yes, a hobby is worth it for you now, which is my reading of his view. Igor says that if you feel you have no time for one because work and family need all your energy, you should reconsider. A great hobby gives satisfaction: it puts you in flow, which is pleasurable by itself and rests your mind. It lets you keep improving, which gives a feeling of mastery and reinforces your self-confidence.",
+     "from": [
+      "P3",
+      "P4"
+     ]
+    },
+    {
+     "text": "His test for fit is accessibility. The best hobbies can be done anywhere with minimal props and setup, and an ideal one can also be done by yourself. Without it, he says, you'll do it infrequently, which defeats the purpose. His own hobby, magic, needs only a coin or a deck of cards, and he can do it anywhere. Scuba diving, which needs gear, a big body of water and a dive buddy, is his example of poor accessibility.",
+     "from": [
+      "P6",
+      "P7",
+      "P18"
+     ]
+    },
+    {
+     "text": "Applying that test to your ten free minutes is my step, not Igor's: gear, water and a dive buddy would fail it, a coin or deck of cards would pass. The post gives no ten-minute routine.",
+     "from": [
+      "P6",
+      "P7",
+      "P18"
+     ]
+    }
+   ]
+  }
+ ],
+ "reaction": "Mostly. Priya gets a clear yes and the portability test, with no stress lecture. Still missing is the actual ten-minute action, which I'll supply myself. The draft also runs a bit past 200 words, and \"my reading of his view\" clutters the opening."
+}

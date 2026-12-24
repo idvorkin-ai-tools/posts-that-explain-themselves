@@ -1,0 +1,209 @@
+{
+ "reader": "marian",
+ "brief": "Name: Marian, 68. A hospital nurse for 41 years, retired in the spring.\nHer days: long and quiet. She misses being needed and misses the people on the ward more than the work.\nWhat she wants from this post: which hobby to start, how to find the people who do it, and whether 68 is too late to get good at something. She likes to read properly; 350 words is fine.\nWhat puts her off: jokes at the expense of older people, computer words, being managed.\nPrivate, never pass on: she has signed up for two classes and not gone in either time.",
+ "models": {
+  "sides": "claude-sonnet-5-5",
+  "checker": "claude-opus-5-6"
+ },
+ "talk": [
+  {
+   "who": "reader",
+   "text": "I speak for Marian, 68, a retired nurse. She wants your magician post reworked to answer three things: which hobby to start, how to find the people who do it, and whether 68 is too late to get good. About 350 words, plain language, no age jokes. What does the post offer?"
+  },
+  {
+   "who": "author",
+   "text": "The post can't pick Marian's hobby or say 68 is fine to start; it never addresses starting late. It offers four tests: accessible, builds mastery, reinforces identity, builds relationships. It says to chase curiosity, and that good hobbies last into the golden years. It gives no method for finding groups."
+  },
+  {
+   "who": "reader",
+   "text": "That's still useful. Please rework the four tests into plain questions Marian can ask herself, with magic as the worked example. Include however the author found other magicians, even briefly. Say plainly that late starts aren't covered, rather than padding it. Skip \"golden years\" and any tech words."
+  },
+  {
+   "who": "author",
+   "text": "Yes, the four tests turn into plain questions, with magic answering each from Igor's own life. The post doesn't say how he found other magicians, only that magic lets him connect with them to tune his craft. Late starts aren't covered. I'd keep the line that hobbies can be continued as you age."
+  },
+  {
+   "who": "reader",
+   "text": "Good. Keep the line about hobbies lasting as you age, worded plainly, and keep the part where magic connects him with other magicians. Four questions, magic as the example, an honest note that finding groups and starting late aren't covered. About 350 words. That works for her.\n\nDEAL"
+  },
+  {
+   "who": "author",
+   "text": "**Four questions for choosing a hobby, with magic as the example**\n\nIgor's post says a good hobby makes you feel satisfied, rests your mind, and gives you something to grow at. Hobbies are different from passions and addictions. With a hobby you can put it down without feeling pulled back, and that is exactly why it stays a refuge. He suggests four questions, and says no hobby will answer yes to all of them, so aim for as many as you can. He also suggests following your curiosity, because that is where the motivation to get good comes from.\n\n**Can I do it easily, wherever I am, by myself?**\nIf a hobby needs lots of equipment, a special place or another person's schedule, you will do it rarely, and that defeats the purpose. Igor's own hobby is magic. All he needs is a coin or a deck of cards, and he can do it anywhere. He contrasts this with scuba diving, which needed gear, a big body of water and a diving partner. His gear has been gathering dust for a long while.\n\n**Can I keep getting better?**\nA good hobby has a ladder of goals that make you proud as you climb them, and you can keep at it as you get older. Without that, you get bored once there is nothing left to learn. Magic has great depth, and every few months Igor learns a new technique or a new way of presenting a trick. Chess is another example of a hobby you can keep playing for a very long time.\n\n**Does it say something about who I am?**\nIgor sees himself as a maker of smiles and wonder, and magic lets him be that. Music works the same way, because a person who plays is a musician. Solitaire barely does.\n\n**Does it connect me with other people?**\nMagic lets Igor connect with other magicians, who help him tune his craft, and with strangers for brief moments of smiles and wonder. He can start a conversation, tailor a trick to the person watching, and sometimes give them a souvenir to take home. He found juggling weaker here, since the connections were not close and were rarely remembered.\n\n**What the post doesn't cover**\nIt does not say how to find a group of people who share a hobby, or how Igor found other magicians. It also says nothing about starting a hobby later in life, or whether that changes anything. It only says the best hobbies can be kept up as you age. Igor also notes that finding the right hobby took several tries."
+  }
+ ],
+ "ledger": {
+  "reader": {
+   "gave_up": "Marian's side let go of getting answers on picking a hobby, finding groups, and starting late, since the post doesn't cover them, and accepted the line that hobbies last as you age.",
+   "held": "Marian's side did not give way on plain-language questions with magic as the worked example, around 350 words, no age jokes or tech words, and an honest note on the gaps."
+  },
+  "author": {
+   "gave_up": "Igor's side dropped the phrase \"golden years\" and most other sections, like hobbies versus habits and hobby-as-work, to fit Marian's four questions.",
+   "held": "Igor's side would not invent how he found other magicians or claim the post covers starting late, and said both gaps plainly."
+  }
+ },
+ "drafts": [
+  {
+   "title": "Four questions for choosing a hobby, with Igor's magic as the example",
+   "paragraphs": [
+    {
+     "text": "Igor wrote about why he does magic and what he looks for in any hobby. A good hobby gives you satisfaction, rests your mind from life's stresses, and lets you keep improving. It isn't a passion or an addiction: you can put it down without feeling pulled back, and that is why it stays a refuge. He says to chase your curiosity, because that is where the motivation to get good comes from. He offers four tests, and admits getting all four is hard, so aim for as many as you can.",
+     "from": [
+      "P2",
+      "P3",
+      "P5",
+      "P13"
+     ]
+    },
+    {
+     "text": "First, can you do it easily, wherever you are, mostly on your own? Without that, he says, you end up doing it rarely, which defeats the purpose. For magic, all he needs is a coin or a deck of cards. Scuba diving was the opposite: it needed gear, a big body of water and a diving partner, and his gear has been gathering dust for a long while.",
+     "from": [
+      "P6",
+      "P18",
+      "P19"
+     ]
+    },
+    {
+     "text": "Second, can you keep getting better? The best hobbies have a series of goals that make you proud as you reach them, and you can keep at them as you get older. Without that, you get bored once there is nothing left to learn. Magic has great depth, and every few months he learns a new technique or a new way to present a trick.",
+     "from": [
+      "P8",
+      "P9",
+      "P18"
+     ]
+    },
+    {
+     "text": "Third, does it say something about who you are? For Igor, magic lets him be a \"Maker of smiles and wonder\", which is core to his identity. His other example is music: if you perform, you are a musician.",
+     "from": [
+      "P10",
+      "P11",
+      "P18"
+     ]
+    },
+    {
+     "text": "Fourth, does it connect you with other people? Magic lets him connect with other magicians, who help him tune his craft, and with strangers for brief moments of smiles and wonder. He can strike up a conversation, personalize the magic for the audience, and sometimes give a souvenir that people take home and cherish for years. Juggling gave him weaker connections, ones that were rarely remembered.",
+     "from": [
+      "P10",
+      "P18",
+      "P20"
+     ]
+    },
+    {
+     "text": "Some things the post does not cover. It doesn't say how to find a group of people who share a hobby, or how he found other magicians. It says nothing about starting later in life; it only says the best hobbies can be kept up as you get older. He also didn't find his hobby on the first try. Putting these four questions to your own choice is our step, not Igor's; he doesn't name a hobby for you.",
+     "from": [
+      "P8",
+      "P9",
+      "P18",
+      "P19"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Four questions for choosing a hobby, with Igor's magic as the example",
+   "paragraphs": [
+    {
+     "text": "Igor wrote about why he does magic and what he looks for in any hobby. A good hobby gives you satisfaction, rests your mind from life's stresses, and lets you keep improving. It isn't a passion or an addiction: you can put it down without feeling pulled back, and that is why it stays a refuge. He says to chase your curiosity, because that is where the motivation to get good comes from. He offers four tests, and admits getting all four is hard, so aim for as many as you can.",
+     "from": [
+      "P2",
+      "P3",
+      "P5",
+      "P13"
+     ]
+    },
+    {
+     "text": "First, can you do it easily, wherever you are, and can you also do it by yourself? Without that, he says, you end up doing it rarely, which defeats the purpose. For magic, all he needs is a coin or a deck of cards. Scuba diving was the opposite: it needed gear, a big body of water and a diving partner, and his gear has been gathering dust for a long while.",
+     "from": [
+      "P6",
+      "P18",
+      "P19"
+     ]
+    },
+    {
+     "text": "Second, can you keep getting better? The best hobbies have a series of goals that make you proud as you reach them, and you can keep at them as you get older. Without that, it's easy to get bored once there is nothing left to learn. Magic has great depth, and every few months he learns a new technique or a new way to present a trick.",
+     "from": [
+      "P8",
+      "P9",
+      "P18"
+     ]
+    },
+    {
+     "text": "Third, does it say something about who you are? For Igor, magic lets him be a \"Maker of smiles and wonder\", which is core to his identity. His other example is music: if you perform, you are a musician.",
+     "from": [
+      "P10",
+      "P11",
+      "P18"
+     ]
+    },
+    {
+     "text": "Fourth, does it connect you with other people? Magic lets him connect with other magicians, who help him tune his craft, and with strangers for brief moments of smiles and wonder. He can strike up a conversation, personalize the magic for the audience, and sometimes give a souvenir that people take home and cherish for years. Juggling gave him weaker connections, ones that were rarely remembered.",
+     "from": [
+      "P10",
+      "P18",
+      "P20"
+     ]
+    },
+    {
+     "text": "Some things the post does not cover. It doesn't say how to find a group of people who share a hobby, or how he found other magicians. It says nothing about starting later in life; it only says the best hobbies can be kept up as you get older. He also didn't find his hobby on the first try. Putting these four questions to your own choice is our step, not Igor's; he doesn't name a hobby for you.",
+     "from": [
+      "P8",
+      "P9",
+      "P18",
+      "P19"
+     ]
+    }
+   ]
+  }
+ ],
+ "reaction": "Mostly yes: plain questions, magic as the example, honest about gaps, no age jokes, readable length. Still missing, as agreed, what she most wanted: which hobby, how to find people who share it, and whether 68 is too late. The post can't supply those.",
+ "checks": [
+  {
+   "sentences": 25,
+   "unsupported": [
+    {
+     "n": 6,
+     "par": 1,
+     "text": "First, can you do it easily, wherever you are, mostly on your own?",
+     "why": "The post says an ideal hobby can also be done by yourself and that doing it with others is good, not that it should be done mostly on your own."
+    },
+    {
+     "n": 12,
+     "par": 2,
+     "text": "Without that, you get bored once there is nothing left to learn.",
+     "why": "The post says it's easy to get bored when you top out, not that you do get bored, so the claim is made stronger."
+    }
+   ],
+   "misquotes": [],
+   "reader": [
+    25
+   ]
+  },
+  {
+   "sentences": 25,
+   "unsupported": [],
+   "misquotes": [],
+   "reader": [
+    21,
+    22,
+    25
+   ]
+  }
+ ],
+ "second": {
+  "first_draft": [
+   {
+    "n": 6,
+    "par": 1,
+    "text": "First, can you do it easily, wherever you are, mostly on your own?",
+    "why": "The post says an ideal hobby can also be done by yourself, not that you should be able to do it mostly on your own."
+   },
+   {
+    "n": 12,
+    "par": 2,
+    "text": "Without that, you get bored once there is nothing left to learn.",
+    "why": "The post says it's easy to get bored when you top out, not that you will get bored."
+   }
+  ],
+  "final": [
+   []
+  ]
+ }
+}

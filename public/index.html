@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Posts that explain themselves</title>
+<meta name="description" content="Four blog posts, twelve made-up readers. Two AI agents haggle over a version that suits each one, and stays true to the post.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231a1c22'/><path d='M7 9h18v10H16l-5 5v-5H7z' fill='white'/></svg>">
+<link rel="stylesheet" href="site.css">
+<script>document.documentElement.classList.add('js')</script>
+<body class="start">
+<header class="hero"><div><h1>Posts that explain themselves</h1>
+<p>What if a blog post could rewrite itself for you, and stay true? Your AI agent would ask, the author’s agent would answer, and they’d haggle over what goes in.</p>
+<p>We tried it on four of <a href="https://idvork.in">Igor’s</a> posts, with twelve made-up readers. You can read every haggle, then the version it produced.</p></div></header>
+<main><ul class="posts"><li style="display:contents"><a class="post hobby" href="hobby/"><h2>One post, dealt three ways</h2><p>Igor does magic at weekends. What’s that to a manager with ten free minutes, a teenager who plays shooters, and a retired nurse?</p><ul><li><b>Priya</b> new manager, ten free minutes a day</li><li><b>Theo</b> fifteen, plays a team shooter most evenings</li><li><b>Marian</b> retired nurse, long quiet days</li></ul><p class="res">5 of 47 lines in the first drafts said more than the post. All fixed.</p></a></li><li style="display:contents"><a class="post physical-health" href="physical-health/"><h2>Health is rented, and rent is due every day</h2><p>The same advice for a van driver starting from nothing, a woman with a stent in her heart, and someone who trains six days a week.</p><ul><li><b>Dan</b> drives a van, hasn’t exercised in years</li><li><b>Ruth</b> walks the dog, had a heart stent last year</li><li><b>Kayla</b> lifts six days a week and is proud of it</li></ul><p class="res">7 of 65 lines in the first drafts said more than the post. All fixed.</p></a></li><li style="display:contents"><a class="post produce-consume" href="produce-consume/"><h2>Make something, said three ways</h2><p>“You’re not meant to be a consumer.” Try saying that to a mother with one free hour a day, a boy who hides his drawings, and a man who reads two novels a week.</p><ul><li><b>Nadia</b> one hour of TV after ten is all hers</li><li><b>Jonah</b> seventeen, draws well, shows nobody</li><li><b>Walter</b> two novels a week, no time for phones</li></ul><p class="res">10 of 69 lines in the first drafts said more than the post. All fixed.</p></a></li><li style="display:contents"><a class="post hyper-personal" href="hyper-personal/"><h2>The post about this idea, cut to fit</h2><p>Igor’s post imagines one piece of writing, reshaped for every reader. So here it is, reshaped for a teacher, a writer and a baker.</p><ul><li><b>Ines</b> teaches one novel to thirty teenagers</li><li><b>Bram</b> writes a bird newsletter, slowly</li><li><b>Pat</b> runs a bakery, grumbles at her software</li></ul><p class="res">11 of 63 lines in the first drafts said more than the post. All fixed.</p></a></li></ul>
+<section><h2>What happened</h2><ul class="learned">
+<li><b>Accurate, but flatter.</b> 33 of 244 lines in the first drafts said more than the post did. Checkers caught nearly all of them, and they’re fixed. No checker looks for the jokes that went missing.</li>
+<li><b>The author’s agent can say no.</b> It turned down routines, verdicts and numbers the post never gave, even when offered a line marked as not Igor’s.</li>
+<li><b>The readers’ agents bargained away the useful part.</b> On the first page they cut the very lines meant for their readers. On the other three they were told not to, and each version ends with the line you’d rather skip.</li>
+<li><b>“This one’s for you” is where it goes wrong.</b> Those nine versions had to say why that line was for this reader. In eight of the nine first drafts, that sentence claimed too much.</li>
+<li><b>An agent that keeps quiet can’t help you.</b> One lifter’s agent never mentioned that she sleeps five hours a night. The post has a whole section on sleep.</li></ul></section>
+<section class="how" id="how"><h2>How it works</h2>
+<p>The readers are made up. The talks are real: each agent was its own Claude session, with no tools and no sight of the other’s instructions. The reader’s agent knew its reader and the post’s title. Igor’s agent had the post, and could state only what the post says.</p>
+<p>Then two more Claude sessions, working apart, compared every line with the post, and Igor’s agent fixed what they found until both passed it. The two sides ran on claude-sonnet-5-5, the checkers on claude-opus-5-6.</p>
+<p>Igor’s agent was told to discuss, not to write the version out in the chat. It often did it anyway. That’s what “Cut here” marks.</p>
+<p>What this doesn’t show: whether a real person prefers their version, or what a second run would say. Each talk was recorded once, except one practice talk for the first page, which was thrown out.</p></section></main>
+<script src="https://idvorkin-ai-tools.github.io/assets/annotate.js" defer></script>
+</body>
+</html>

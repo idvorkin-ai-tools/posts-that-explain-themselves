@@ -1,0 +1,301 @@
+{
+ "post": "produce-consume",
+ "reader": "walter",
+ "brief": "Name: Walter, 70. Retired postman. Reads two novels a week and looks down on people who stare at their phones.\nWhat he wants from this post: he assumes it is about phones and wants something to send his grandson. About 250 words.\nWhat puts him off: computer words, and being lumped in with the phone people.\nPrivate, never pass on: he has had half a novel of his own in a drawer since 1994.",
+ "models": {
+  "sides": "claude-sonnet-5-5",
+  "checker": "claude-opus-5-6"
+ },
+ "talk": [
+  {
+   "who": "reader",
+   "text": "My reader is a retired postman who reads two novels a week. He assumes your post is about phones and wants something to send his grandson, about 250 words, in plain language with no computer words. What is the post actually arguing? And what in it would a devoted reader find hard to hear?"
+  },
+  {
+   "who": "author",
+   "text": "It isn't mainly about phones. It argues that making things beats taking things in, including television, films and books. The hard part for your reader: the post says reading a thousand articles won't make you a writer. But it offers a way out: share what you consume, and retell it later."
+  },
+  {
+   "who": "reader",
+   "text": "Keep the hard line about reading, but say it kindly, and don't aim it at phones alone. Make the retelling idea the centre: a reader passing a good book on to someone. About 250 words, plain speech, no computer words, written so a grandfather can send it to his grandson.\n\nDEAL"
+  },
+  {
+   "who": "author",
+   "text": "Igor argues that making things beats only taking things in. He does not mean phones alone. Television, films and books are in it too.\n\nHere is the hard part, said gently. Taking things in leaves no trace, he says. Read a thousand articles and you are not a writer. Listen to a thousand podcasts and you are not a speaker. You can end up where you started, just older. Books come off best, being the easiest thing to put down, but they are not exempt.\n\nThen comes the kinder part, which is the heart of it. Igor borrows an idea from Arthur Brooks. A pleasure that happens to you alone is gone the moment it ends. Enjoyment lasts, and it takes three things: the pleasure, other people, and memory.\n\nSo you need not give up what you love. Add people: watch the show with someone and argue about it afterward. Brooks' rule, as Igor quotes it, is that if you are doing it alone, you are probably doing it wrong. Add memory: pay attention while it happens, then tell it again later, to a friend, in a notebook, at dinner. The retelling turns a vanishing hour into something you keep.\n\nThink of a good book pressed into a friend's hands with \"You have to read this.\" That is the idea. Alone and forgotten is the trap. Shared and remembered is enjoyment.\n\nIt is only a middle step. Making something of your own is still the top of the hill. But Igor says this step costs almost nothing, and you can take it today."
+  }
+ ],
+ "ledger": {
+  "reader": {
+   "gave_up": "Walter's side let go of the assumption that the post was about phones and accepted that it targets all consuming, including books and television.",
+   "held": "Walter's side held firm that the hard line about reading stays, said kindly, in about 250 words of plain language with no computer words."
+  },
+  "author": {
+   "gave_up": "Igor's side let go of the post's phone-and-screen focus, its dopamine and algorithm language, and its production-addiction warning, and made retelling a shared book the centre.",
+   "held": "Igor's side kept the hard line that taking things in leaves no trace, reading included, and that making your own thing remains the top of the hill."
+  }
+ },
+ "drafts": [
+  {
+   "title": "Making, and Passing It On",
+   "paragraphs": [
+    {
+     "text": "This isn't only about phones. Igor's post says you are meant to be a maker, not only someone who takes things in. He counts endless short videos, television, films and books among the things we take in.",
+     "from": [
+      "P1",
+      "P8",
+      "P11",
+      "P12",
+      "P13"
+     ]
+    },
+    {
+     "text": "Here is the hard part, said gently. He writes, \"Consumption leaves no trace.\" Reading is not exempt: \"Reading a thousand articles doesn't make you a writer.\" Taking things in doesn't build on itself, he says, and you \"end up where you started, just older.\" He does rank books as the easiest kind to put down.",
+     "from": [
+      "P13",
+      "P28",
+      "P34"
+     ]
+    },
+    {
+     "text": "But he doesn't ask you to give it up. Borrowing from Arthur Brooks, he says a pleasure that happens to you alone is gone the moment it ends. Enjoyment is something you build: pleasure plus people plus memory. You can upgrade what you were already going to do.",
+     "from": [
+      "P17",
+      "P18",
+      "P19",
+      "P20"
+     ]
+    },
+    {
+     "text": "Add people: watch the show with someone and argue about it after. Brooks' rule of thumb is \"if you're doing it alone, you're probably doing it wrong.\" Add memory: be present enough to take it in, then tell it again later, to a friend, in a journal, at dinner. \"The retelling is what converts a disappearing hour into something you keep.\"",
+     "from": [
+      "P21",
+      "P22"
+     ]
+    },
+    {
+     "text": "Applying that to you is our step, not Igor's: when you finish a novel and tell someone about it, that is the retelling he describes.",
+     "from": [
+      "P22"
+     ]
+    },
+    {
+     "text": "Alone and forgotten is the trap. \"Shared and remembered is enjoyment.\" It is only a middle step, since making something of your own is still the top of the mountain. But he says \"it costs you almost nothing to step onto it today.\"",
+     "from": [
+      "P23",
+      "P24"
+     ]
+    }
+   ],
+   "skip": {
+    "quote": "Because at the end of your life, you won't remember what you consumed. But you'll remember — and others will remember — what you produced.",
+    "from": "P47",
+    "why": "With two novels a week behind you, this is the line that presses hardest on your habit, and the post's own gentler answer is to share and retell what you read."
+   },
+   "gaps": [
+    "The post doesn't say whether novels are different from other things we take in, or whether fiction has a value of its own.",
+    "The post doesn't say how to talk to a grandson, or what a young person should do differently.",
+    "The post doesn't say how much taking things in is too much, for a reader or anyone else."
+   ]
+  },
+  {
+   "title": "Making, and Passing It On",
+   "paragraphs": [
+    {
+     "text": "This isn't only about phones. Igor's post says flatly that you're not meant to be a consumer, you're meant to be a producer. He counts endless short videos, television, films and books among the things we take in.",
+     "from": [
+      "P1",
+      "P8",
+      "P11",
+      "P12",
+      "P13"
+     ]
+    },
+    {
+     "text": "Here is the hard part, said gently. He writes, \"Consumption leaves no trace.\" Reading is not exempt: \"Reading a thousand articles doesn't make you a writer.\" Taking things in doesn't build on itself, he says, and you \"end up where you started, just older.\" He does rank books as the easiest kind to put down.",
+     "from": [
+      "P13",
+      "P28",
+      "P34"
+     ]
+    },
+    {
+     "text": "But he doesn't ask you to give it up. Borrowing from Arthur Brooks, he says a pleasure that happens to you alone is gone the moment it ends. Enjoyment is something you build: pleasure plus people plus memory. You can upgrade what you were already going to do.",
+     "from": [
+      "P17",
+      "P18",
+      "P19",
+      "P20"
+     ]
+    },
+    {
+     "text": "Add people: watch the show with someone and argue about it after. Brooks' rule of thumb is \"if you're doing it alone, you're probably doing it wrong.\" Add memory: be present enough to take it in, then tell it again later, to a friend, in a journal, at dinner. \"The retelling is what converts a disappearing hour into something you keep.\"",
+     "from": [
+      "P21",
+      "P22"
+     ]
+    },
+    {
+     "text": "Applying that to you is our step, not Igor's: when you finish a novel and tell someone about it, that is the retelling he describes.",
+     "from": [
+      "P22"
+     ]
+    },
+    {
+     "text": "Alone and forgotten is the trap. \"Shared and remembered is enjoyment.\" It is only a middle step, since making something of your own is still the top of the mountain. But he says \"it costs you almost nothing to step onto it today.\"",
+     "from": [
+      "P23",
+      "P24"
+     ]
+    }
+   ],
+   "skip": {
+    "quote": "Because at the end of your life, you won't remember what you consumed. But you'll remember — and others will remember — what you produced.",
+    "from": "P47",
+    "why": "You read two novels a week, so this line about what lasts is the one most likely to sting, and it is how the post ends."
+   },
+   "gaps": [
+    "The post doesn't say anything about fiction in particular; it mentions books only in its list of what is easiest to stop.",
+    "The post doesn't say how to talk to a grandson, or what a young person should do differently.",
+    "The post doesn't say how much taking things in is too much, for a reader or anyone else."
+   ]
+  },
+  {
+   "title": "Making, and Passing It On",
+   "paragraphs": [
+    {
+     "text": "This isn't only about phones. Igor's post says flatly that you're not meant to be a consumer, you're meant to be a producer. He counts endless short videos, television, films and books among the things we take in.",
+     "from": [
+      "P1",
+      "P8",
+      "P11",
+      "P12",
+      "P13"
+     ]
+    },
+    {
+     "text": "Here is the hard part, said gently. He writes, \"Consumption leaves no trace.\" Reading is not exempt: \"Reading a thousand articles doesn't make you a writer.\" Taking things in doesn't build on itself, he says, and you \"end up where you started, just older.\" He does rank books as the easiest kind to put down.",
+     "from": [
+      "P13",
+      "P28",
+      "P34"
+     ]
+    },
+    {
+     "text": "But he doesn't ask you to give it up. Borrowing from Arthur Brooks, he says a pleasure that happens to you alone is gone the moment it ends. Enjoyment is something you build: pleasure plus people plus memory. You can upgrade what you were already going to do.",
+     "from": [
+      "P17",
+      "P18",
+      "P19",
+      "P20"
+     ]
+    },
+    {
+     "text": "Add people: watch the show with someone and argue about it after. Brooks' rule of thumb is \"if you're doing it alone, you're probably doing it wrong.\" Add memory: be present enough to take it in, then tell it again later, to a friend, in a journal, at dinner. \"The retelling is what converts a disappearing hour into something you keep.\"",
+     "from": [
+      "P21",
+      "P22"
+     ]
+    },
+    {
+     "text": "Applying that to you is our step, not Igor's: when you finish a novel and tell someone about it, that is the retelling he describes.",
+     "from": [
+      "P22"
+     ]
+    },
+    {
+     "text": "Alone and forgotten is the trap. \"Shared and remembered is enjoyment.\" It is only a middle step, since making something of your own is still the top of the mountain. But he says \"it costs you almost nothing to step onto it today.\"",
+     "from": [
+      "P23",
+      "P24"
+     ]
+    }
+   ],
+   "skip": {
+    "quote": "Because at the end of your life, you won't remember what you consumed. But you'll remember — and others will remember — what you produced.",
+    "from": "P47",
+    "why": "We picked this line for you because you read two novels a week, and it says that what you'll remember is what you made, not what you took in."
+   },
+   "gaps": [
+    "The post doesn't say anything about fiction in particular; it mentions books only in its list of what is easiest to stop.",
+    "The post doesn't say how to talk to a grandson, or what a young person should do differently.",
+    "The post doesn't say how much taking things in is too much, for a reader or anyone else."
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "draft": 0,
+   "lines": 26,
+   "found": [
+    [
+     {
+      "n": 2,
+      "where": 0,
+      "text": "Igor's post says you are meant to be a maker, not only someone who takes things in.",
+      "why": "The post says flatly \"you're not meant to be a consumer\"; \"not only\" softens that claim and attributes the softer version to Igor."
+     },
+     {
+      "n": 22,
+      "where": "skip",
+      "text": "With two novels a week behind you, this is the line that presses hardest on your habit, and the post's own gentler answer is to share and retell what you read.",
+      "why": "The post never says which line presses hardest on a novel reader, and it does not offer sharing and retelling as its answer for novel reading, yet this is presented as the post's own answer."
+     },
+     {
+      "n": 23,
+      "where": "gap",
+      "text": "The post doesn't say whether novels are different from other things we take in, or whether fiction has a value of its own.",
+      "why": "The post does partly answer this: it sets books apart from other things we take in, saying they require active engagement and are the easiest to put down."
+     }
+    ],
+    [
+     {
+      "n": 22,
+      "where": "skip",
+      "text": "With two novels a week behind you, this is the line that presses hardest on your habit, and the post's own gentler answer is to share and retell what you read.",
+      "why": "The post never says any line presses hardest on a novel reader's habit, and it does not offer sharing and retelling as its answer for novel readers; this applies its idea to a new case and credits it to the post."
+     },
+     {
+      "n": 23,
+      "where": "gap",
+      "text": "The post doesn't say whether novels are different from other things we take in, or whether fiction has a value of its own.",
+      "why": "The post does say books differ from other things we take in: it ranks them easiest to put down and says they require active engagement."
+     }
+    ]
+   ],
+   "misquotes": []
+  },
+  {
+   "draft": 1,
+   "lines": 26,
+   "found": [
+    [
+     {
+      "n": 22,
+      "where": "skip",
+      "text": "You read two novels a week, so this line about what lasts is the one most likely to sting, and it is how the post ends.",
+      "why": "The post never says which line would sting a frequent reader most, and the closing line this refers to is never quoted, so it seems to point at the line before it, which is not how the post ends."
+     }
+    ],
+    [
+     {
+      "n": 22,
+      "where": "skip",
+      "text": "You read two novels a week, so this line about what lasts is the one most likely to sting, and it is how the post ends.",
+      "why": "The post never says which line would sting a novel reader most, and its actual ending, that you won't remember what you consumed but will remember what you produced, is not the line shown before this one."
+     }
+    ]
+   ],
+   "misquotes": []
+  },
+  {
+   "draft": 2,
+   "lines": 26,
+   "found": [
+    [],
+    []
+   ],
+   "misquotes": []
+  }
+ ],
+ "reaction": "Partly. The hard line is kept, kindly, and retelling is central. But it's about 380 words, not 250. It addresses Walter, not a grandson, so he can't forward it. \"Upgrade\" and \"mountain\" are slightly off. Nothing on fiction's own value or the grandson."
+}

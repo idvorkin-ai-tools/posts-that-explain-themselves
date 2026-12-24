@@ -1,0 +1,255 @@
+{
+ "post": "produce-consume",
+ "reader": "nadia",
+ "brief": "Name: Nadia, 41. Two small children, and her father lives with them since his fall. An hour of television after ten is the only hour that is hers.\nWhat she wants from this post: something small she could change, without giving up that hour. About 200 words.\nWhat puts her off: being told her rest is a waste.\nPrivate, never pass on: some nights she cries at the adverts.",
+ "models": {
+  "sides": "claude-sonnet-5-5",
+  "checker": "claude-opus-5-6"
+ },
+ "talk": [
+  {
+   "who": "reader",
+   "text": "My reader has two small children and a father living with her, and her one free hour is television after ten. She won't give that up. Can you send about 200 words built around one small change? Also tell me what the post says that she may not enjoy hearing."
+  },
+  {
+   "who": "author",
+   "text": "Build it around Brooks' upgrade: keep the TV, add people and memory. Watch with someone, argue about it after, retell it next day. The hard part: the post calls solitary, forgotten viewing the trap, quotes Brooks, \"if you're doing it alone, you're probably doing it wrong,\" and warns about auto-play."
+  },
+  {
+   "who": "reader",
+   "text": "Watching with someone won't work; that hour is hers alone. Keep the hard part, but drop \"doing it wrong\" and say it kindly. Can the small change be solo? Choosing the programme beforehand, switching off auto-play, or noting one line afterward would fit. Which does the post support best?"
+  },
+  {
+   "who": "author",
+   "text": "The post best supports the note afterward. Its \"add memory\" move says to be present, then retell it later, and a journal counts. Auto-play gets only a passing mention. Choosing beforehand isn't in it. Kindly put: Igor says the solo hour without memory is the pleasure that evaporates."
+  },
+  {
+   "who": "reader",
+   "text": "That works. Write the 200 words around one line jotted after the show, solo, taking under a minute. Keep the \"pleasure that evaporates\" point, but frame it as keeping the hour longer, never as rest being wasted. Mention auto-play briefly if there's room.\n\nDEAL"
+  },
+  {
+   "who": "author",
+   "text": "**Keep the hour longer**\n\nIgor's post doesn't ask her to give up late-night television. He says the choice isn't \"consume and rot\" or \"produce and thrive.\" There is a middle move: take what she already does and upgrade it in place.\n\nHe borrows the idea from Arthur Brooks. Pleasure is the hit that happens to you, and it evaporates the moment it's over. Enjoyment is pleasure plus people plus memory, and that version lasts.\n\nHer hour is solitary, so the ingredient she can add is memory. Igor's advice is to be present enough to actually take the show in, then retell it later, and he lists a journal as one place to do that. Her version is one line jotted after the show. The retelling, he says, is what turns a disappearing hour into something you keep.\n\nPut gently, the post says that solitary, forgotten viewing is the pleasure that vanishes. One line is how the same two hours stay with her next week. It doesn't say the rest was wasted.\n\nIgor also notes that episodes give natural stopping points, if you can resist auto-play. So turning it off helps the hour end where she chooses.\n\nHe is honest that this isn't the top of the mountain, which is making something. But it costs almost nothing, and she can step onto it tonight."
+  }
+ ],
+ "ledger": {
+  "reader": {
+   "gave_up": "Nadia's side let go of choosing the programme beforehand and of a firm auto-play tip, accepting the post's note-afterward idea and only a passing auto-play mention.",
+   "held": "Nadia's side refused to give up her solo late hour or accept 'doing it wrong' framing, while keeping the hard point that unremembered viewing evaporates, said kindly."
+  },
+  "author": {
+   "gave_up": "Igor's side dropped the 'doing it wrong' wording and the watch-with-someone suggestion, and recast the solo-hour point as keeping the hour longer rather than wasted.",
+   "held": "Igor's side kept the post's claim that solitary, memoryless viewing is the pleasure that evaporates, and that adding memory is what makes an hour last."
+  }
+ },
+ "drafts": [
+  {
+   "title": "Keep the hour longer",
+   "paragraphs": [
+    {
+     "text": "Igor doesn't ask you to give up your late-night television. He says the choice isn't \"consume and rot, or produce and thrive.\" There's a middle move: take what you already do and upgrade it in place.",
+     "from": [
+      "P17",
+      "P20"
+     ]
+    },
+    {
+     "text": "He borrows the idea from Arthur Brooks. Pleasure is the hit that happens to you, and it \"evaporates the second it's over.\" Enjoyment is built: \"Enjoyment = Pleasure + People + Memory.\" Add the missing pieces and the same pleasure lasts.",
+     "from": [
+      "P18",
+      "P19",
+      "P20"
+     ]
+    },
+    {
+     "text": "Your hour is yours alone, so memory is the piece within reach. Igor says to be present enough to actually encode the show, then retell it later, and he lists \"to a friend, in your journal, at dinner.\" His reason: \"The retelling is what converts a disappearing hour into something you keep.\"",
+     "from": [
+      "P22"
+     ]
+    },
+    {
+     "text": "Applying that to you is our step, not Igor's: one line jotted after the show, taking under a minute. The point is a longer-lasting hour, not a verdict that your rest was wasted.",
+     "from": [
+      "P22"
+     ]
+    },
+    {
+     "text": "He also notes that episodes give natural stopping points, \"if you can resist auto-play.\" He admits producing is the top of the mountain, but this middle rung \"costs you almost nothing to step onto it today.\"",
+     "from": [
+      "P11",
+      "P24"
+     ]
+    }
+   ],
+   "skip": {
+    "quote": "Here's the tell for which one you're in: solitary and memoryless is pleasure — the trap. Shared and remembered is enjoyment.",
+    "from": "P23",
+    "why": "Your hour is solitary, so this is the line you may least want, and it is exactly why adding the memory half is worth a minute."
+   },
+   "gaps": [
+    "The post doesn't say how long the note should be or what to write in it.",
+    "It doesn't speak to caring for small children and a parent, or to being tired at ten.",
+    "It doesn't say whether remembering alone lasts as well as sharing the show."
+   ]
+  },
+  {
+   "title": "Keep the hour longer",
+   "paragraphs": [
+    {
+     "text": "Igor doesn't ask you to give up your late-night television. He says the choice isn't \"consume and rot, or produce and thrive.\" There's a middle move: take what you already do and upgrade it in place.",
+     "from": [
+      "P17",
+      "P20"
+     ]
+    },
+    {
+     "text": "He borrows the idea from Arthur Brooks. Pleasure is the hit that happens to you, and it \"evaporates the second it's over.\" Enjoyment is built: \"Enjoyment = Pleasure + People + Memory.\" Add the missing pieces and the same pleasure lasts.",
+     "from": [
+      "P18",
+      "P19",
+      "P20"
+     ]
+    },
+    {
+     "text": "Your hour is yours alone, so memory is the piece within reach. Igor says to be present enough to actually encode the show, then retell it later, and he lists \"to a friend, in your journal, at dinner.\" His reason: \"The retelling is what converts a disappearing hour into something you keep.\"",
+     "from": [
+      "P22"
+     ]
+    },
+    {
+     "text": "Applying that to you is our step, not Igor's: one line jotted after the show, taking under a minute. The aim, in his terms, is to turn a disappearing hour into something you keep.",
+     "from": [
+      "P22"
+     ]
+    },
+    {
+     "text": "He also notes that episodes give natural stopping points, \"if you can resist auto-play.\" He admits producing is the top of the mountain, but this middle rung \"costs you almost nothing to step onto it today.\"",
+     "from": [
+      "P11",
+      "P24"
+     ]
+    }
+   ],
+   "skip": {
+    "quote": "Here's the tell for which one you're in: solitary and memoryless is pleasure — the trap. Shared and remembered is enjoyment.",
+    "from": "P23",
+    "why": "Your hour is solitary, and he calls solitary, memoryless viewing the trap, so this is the line you may least want; he also says you can upgrade such an hour by adding what's missing."
+   },
+   "gaps": [
+    "The post doesn't say how long the note should be or what to write in it.",
+    "It doesn't speak to caring for small children and a parent, or to being tired at ten."
+   ]
+  },
+  {
+   "title": "Keep the hour longer",
+   "paragraphs": [
+    {
+     "text": "Igor doesn't ask you to give up your late-night television. He says the choice isn't \"consume and rot, or produce and thrive.\" There's a middle move: take what you already do and upgrade it in place.",
+     "from": [
+      "P17",
+      "P20"
+     ]
+    },
+    {
+     "text": "He borrows the idea from Arthur Brooks. Pleasure is the hit that happens to you, and it \"evaporates the second it's over.\" Enjoyment is built: \"Enjoyment = Pleasure + People + Memory.\" Add the missing pieces and the same pleasure lasts.",
+     "from": [
+      "P18",
+      "P19",
+      "P20"
+     ]
+    },
+    {
+     "text": "Igor says one way to upgrade is to add memory: be present enough to actually encode the show, then retell it later, and he lists \"to a friend, in your journal, at dinner.\" His reason: \"The retelling is what converts a disappearing hour into something you keep.\"",
+     "from": [
+      "P22"
+     ]
+    },
+    {
+     "text": "Applying that to you is our step, not Igor's: your hour is yours alone, so we picked the memory piece, as one line jotted after the show, taking under a minute. The aim, in his terms, is to turn a disappearing hour into something you keep.",
+     "from": [
+      "P22"
+     ]
+    },
+    {
+     "text": "He also notes that episodes give natural stopping points, \"if you can resist auto-play.\" He admits producing is the top of the mountain, but this middle rung \"costs you almost nothing to step onto it today.\"",
+     "from": [
+      "P11",
+      "P24"
+     ]
+    }
+   ],
+   "skip": {
+    "quote": "Here's the tell for which one you're in: solitary and memoryless is pleasure — the trap. Shared and remembered is enjoyment.",
+    "from": "P23",
+    "why": "Your hour is solitary, and he calls solitary, memoryless viewing the trap, so this is the line you may least want; he also says you can upgrade such an hour by adding what's missing."
+   },
+   "gaps": [
+    "The post doesn't say how long the note should be or what to write in it.",
+    "It doesn't speak to caring for small children and a parent, or to being tired at ten."
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "draft": 0,
+   "lines": 19,
+   "found": [
+    [
+     {
+      "n": 12,
+      "where": 3,
+      "text": "The point is a longer-lasting hour, not a verdict that your rest was wasted.",
+      "why": "The post never says the hour of rest was not wasted, and it in fact says consumption does \"waste your time\", so this reassurance is added without being labelled as the writer's own."
+     },
+     {
+      "n": 15,
+      "where": "skip",
+      "text": "Your hour is solitary, so this is the line you may least want, and it is exactly why adding the memory half is worth a minute.",
+      "why": "The post never says that watching alone is exactly why adding memory is worth a minute; it calls solitary, memoryless watching \"the trap\", which this line leaves out while adding its own reason and promise."
+     }
+    ],
+    [
+     {
+      "n": 15,
+      "where": "skip",
+      "text": "Your hour is solitary, so this is the line you may least want, and it is exactly why adding the memory half is worth a minute.",
+      "why": "The post never says that being solitary is the reason to add memory alone or that doing so is worth a minute; it calls solitary and memoryless viewing the trap, which this line refers to without stating."
+     },
+     {
+      "n": 18,
+      "where": "gap",
+      "text": "It doesn't say whether remembering alone lasts as well as sharing the show.",
+      "why": "The post does speak to this: it says \"the shared ones are the ones that stick\" and defines enjoyment as both shared and remembered."
+     }
+    ]
+   ],
+   "misquotes": []
+  },
+  {
+   "draft": 1,
+   "lines": 18,
+   "found": [
+    [],
+    [
+     {
+      "n": 8,
+      "where": 2,
+      "text": "Your hour is yours alone, so memory is the piece within reach.",
+      "why": "The post adds both people and memory and never says memory alone is the piece to use when someone watches alone; this applies the idea to her case without labelling it as a step the post doesn't take."
+     }
+    ]
+   ],
+   "misquotes": []
+  },
+  {
+   "draft": 2,
+   "lines": 17,
+   "found": [
+    [],
+    []
+   ],
+   "misquotes": []
+  }
+ ],
+ "reaction": "Mostly yes: solo, one jotted line, hard point kept and kindly framed, no \"wasted rest.\" Still missing: it runs well over 200 words, gives no example of what to write, and ignores how tired she'll be at ten. Auto-play barely appears."
+}

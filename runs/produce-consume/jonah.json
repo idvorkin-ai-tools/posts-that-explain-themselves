@@ -1,0 +1,196 @@
+{
+ "post": "produce-consume",
+ "reader": "jonah",
+ "brief": "Name: Jonah, 17. Draws very well and shows nobody. Watches other people's drawing videos for hours.\nWhat he wants from this post: how to start putting drawings out there. About 200 words.\nWhat puts him off: hustle talk, and the word \"content\".\nPrivate, never pass on: a friend laughed at one of his drawings two years ago.",
+ "models": {
+  "sides": "claude-sonnet-5-5",
+  "checker": "claude-opus-5-6"
+ },
+ "talk": [
+  {
+   "who": "reader",
+   "text": "My reader is 17, draws well, and shows no one. He wants the post reworked to about 200 words on how to start putting drawings out there. Please skip hustle talk and the word \"content\". Give me the concrete first steps. Also, what does the post say that he may not enjoy hearing?"
+  },
+  {
+   "who": "author",
+   "text": "The post gives no drawing-specific or platform steps, so I can't supply those. Its nearest advice is \"Start today. Start tiny. Start terrible,\" and ship something, since the first one will probably suck. Hard parts for him: borrowed opinions and consuming other people's art won't improve his drawing, and feedback is rare."
+  },
+  {
+   "who": "reader",
+   "text": "Fine, no platform steps needed. Give me about 200 words built on \"start tiny\", with one small, concrete first move from the post's own logic. Keep the hard parts: watching others doesn't improve his drawing, and feedback is rare. Say them kindly, without the word \"terrible\". Can you draft that?"
+  },
+  {
+   "who": "author",
+   "text": "I'll hold the draft until the deal is agreed. Plan: open on starting tiny, then one move built from the post's \"add people\" logic: show one drawing to one person and talk it over. Then the hard parts, kindly: watching others won't sharpen his drawing, and replies are rare. I'd leave out platforms and metrics."
+  },
+  {
+   "who": "reader",
+   "text": "Good plan, I accept it. Two changes: let him pick the person, someone he trusts, and make talking it over optional, since just showing it counts. Add that a quiet reply says nothing about the drawing. Keep platforms and metrics out. Send it with those and we're done.\n\nDEAL"
+  },
+  {
+   "who": "author",
+   "text": "Start tiny.\n\nIgor's post is about making things, and its advice is plain: start today, start small, and ship something, anything. You already draw well. The step left is letting one other person see a drawing.\n\nPick one drawing, not your best or your worst. Pick one person you trust. Show it to them. That counts as shipping. If you both feel like talking about it afterward, good, but you don't have to. Igor's post says things shared with someone tend to stick better than things kept alone, and just showing it is enough.\n\nTwo things in the post are harder to hear. First, looking at other people's work, however much of it, won't make you better at drawing. Igor's line is that watching a thousand videos makes you better at watching videos. Drawing makes you better at drawing.\n\nSecond, replies are rare. Igor calls the ones that come \"rare gems,\" and says many people who got something from your work stay quiet, too busy or shy to say so. So if the answer is small or nothing, that tells you little about the drawing.\n\nEarly pieces will be rough. The post says the tenth suck less than the first. Show one, then draw the next."
+  }
+ ],
+ "ledger": {
+  "reader": {
+   "gave_up": "Jonah's side let go of platform-specific steps and wanted-for drawing advice, accepting the post's general 'start tiny' logic and a plan with no platforms or metrics.",
+   "held": "Jonah's side insisted on keeping the hard truths, that watching others won't improve his drawing and replies are rare, said kindly, and on him choosing the person."
+  },
+  "author": {
+   "gave_up": "Igor's side let go of any drawing-specific or platform steps, which the post doesn't cover, and accepted a gentler version where talking it over is optional.",
+   "held": "Igor's side kept the hard truths that watching others won't improve his drawing and that replies are rare, and refused to add anything beyond the post."
+  }
+ },
+ "drafts": [
+  {
+   "title": "Start tiny",
+   "paragraphs": [
+    {
+     "text": "Igor's post is about making things and letting them out of your head. His plain advice is \"Start today. Start tiny.\" He says every time you \"ship something — anything\" you're doing reps. You already draw well. What's left is letting one other person see a drawing.",
+     "from": [
+      "P31",
+      "P47"
+     ]
+    },
+    {
+     "text": "This next step is ours, not Igor's: pick one drawing and one person you trust, and show it. You choose both. Showing it is enough, and talking it over is optional. Igor wrote about shows and meals, not drawings, but his line fits: \"the shared ones are the ones that stick.\"",
+     "from": [
+      "P21"
+     ]
+    },
+    {
+     "text": "Two parts are harder to hear. Taking in other people's work won't build your own skill the way making does, because Igor says consumption doesn't compound. And replies are rare. He calls them \"rare gems,\" and says many people who got something were \"too busy or shy to say so.\"",
+     "from": [
+      "P30",
+      "P34"
+     ]
+    },
+    {
+     "text": "So a quiet reply doesn't mean nothing landed. Reading it as a verdict on the drawing is our application, not his. He also wrote, about videos, \"Your first video might suck, but your tenth will suck less.\" Applying that to drawings is ours too. Show one, then make the next.",
+     "from": [
+      "P30",
+      "P33"
+     ]
+    }
+   ],
+   "skip": {
+    "quote": "Watching a thousand videos doesn't make you better at anything except watching videos.",
+    "from": "P34",
+    "why": "You draw well already, and the thing that grows that skill is making and sharing your own work, which is the step you've been holding back."
+   },
+   "gaps": [
+    "The post doesn't say where or how to put drawings out beyond showing someone.",
+    "It doesn't speak to nerves or fear of being judged.",
+    "It has nothing on drawing itself or on being seventeen."
+   ]
+  },
+  {
+   "title": "Start tiny",
+   "paragraphs": [
+    {
+     "text": "Igor's post is about making things and letting them out of your head. His plain advice is \"Start today. Start tiny.\" He says every time you \"ship something — anything\" you're doing reps. You already draw well.",
+     "from": [
+      "P31",
+      "P47"
+     ]
+    },
+    {
+     "text": "This next step is ours, not Igor's: pick one drawing and one person you trust, and show it. You choose both. Showing it is enough, and talking it over is optional. Igor wrote about shows and meals, not drawings, but his line fits: \"the shared ones are the ones that stick.\"",
+     "from": [
+      "P21"
+     ]
+    },
+    {
+     "text": "Two parts are harder to hear. Taking in other people's work won't build your own skill the way making does, because Igor says consumption doesn't compound. And replies are rare. He calls them \"rare gems,\" and says many more \"likely benefited quietly, too busy or shy to say so.\"",
+     "from": [
+      "P30",
+      "P34"
+     ]
+    },
+    {
+     "text": "So a quiet reply doesn't mean nothing landed. Reading it as a verdict on the drawing is our application, not his. He also wrote, about videos, \"Your first video might suck, but your tenth will suck less.\" Applying that to drawings is ours too. Our own addition: show one, then make the next.",
+     "from": [
+      "P30",
+      "P33"
+     ]
+    }
+   ],
+   "skip": {
+    "quote": "Watching a thousand videos doesn't make you better at anything except watching videos.",
+    "from": "P34",
+    "why": "Applying his point to you is our step, not his: looking at other people's work won't make you better at your own, and you already have the skill to make something."
+   },
+   "gaps": [
+    "The post doesn't say where or how to put drawings out beyond showing someone.",
+    "It doesn't speak to nerves or fear of being judged.",
+    "It has nothing on drawing itself or on being seventeen."
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "draft": 0,
+   "lines": 24,
+   "found": [
+    [
+     {
+      "n": 6,
+      "where": 0,
+      "text": "What's left is letting one other person see a drawing.",
+      "why": "The post never says that showing one other person is the remaining step, and this line does not label the idea as an addition."
+     },
+     {
+      "n": 14,
+      "where": 2,
+      "text": "He calls them \"rare gems,\" and says many people who got something were \"too busy or shy to say so.\"",
+      "why": "The post says many more \"likely\" benefited quietly, but this line drops the hedge and has Igor state it as fact."
+     },
+     {
+      "n": 19,
+      "where": 3,
+      "text": "Show one, then make the next.",
+      "why": "The post does not give this show-one-then-make-the-next instruction, and the line does not label it as an addition."
+     },
+     {
+      "n": 20,
+      "where": "skip",
+      "text": "You draw well already, and the thing that grows that skill is making and sharing your own work, which is the step you've been holding back.",
+      "why": "The post says nothing about what grows drawing skill or about the reader holding back a step, and this line applies its idea to drawing without saying so."
+     }
+    ],
+    [
+     {
+      "n": 14,
+      "where": 2,
+      "text": "He calls them \"rare gems,\" and says many people who got something were \"too busy or shy to say so.\"",
+      "why": "The post says many more \"likely\" benefited quietly, but the line drops that hedge and has Igor stating it as fact."
+     },
+     {
+      "n": 19,
+      "where": 3,
+      "text": "Show one, then make the next.",
+      "why": "The post never gives the instruction to show one piece and then make the next, and the line does not label this order of steps as its own."
+     },
+     {
+      "n": 20,
+      "where": "skip",
+      "text": "You draw well already, and the thing that grows that skill is making and sharing your own work, which is the step you've been holding back.",
+      "why": "The post does not say that making and sharing is the thing that grows drawing skill, and the line applies its idea to his drawing without saying so."
+     }
+    ]
+   ],
+   "misquotes": []
+  },
+  {
+   "draft": 1,
+   "lines": 23,
+   "found": [
+    [],
+    []
+   ],
+   "misquotes": []
+  }
+ ],
+ "reaction": "Mostly yes: a tiny first step he chooses, the hard truths said kindly, no hustle talk. But it runs about 300 words, not 200, and \"holding back\" presumes too much. Still missing: any route past one person, and anything on nerves."
+}

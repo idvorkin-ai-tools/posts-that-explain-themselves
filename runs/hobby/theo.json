@@ -1,0 +1,211 @@
+{
+ "reader": "theo",
+ "brief": "Name: Theo, 15. Plays an online team shooter with four friends most evenings and is properly good at it.\nHis parents say it is not a real hobby and want him to \"find one\".\nWhat he wants from this post: a straight answer on whether gaming counts, that he could show his parents. About 200 words, no more.\nWhat puts him off: being lectured, being told what is good for him, adults trying to sound young.\nPrivate, never pass on: he quit guitar two months ago and his parents still think he practises.",
+ "models": {
+  "sides": "claude-sonnet-5-5",
+  "checker": "claude-opus-5-6"
+ },
+ "talk": [
+  {
+   "who": "reader",
+   "text": "My reader is Theo, 15. He plays a team shooter with four friends most evenings and is very good. He wants your post cut to about 200 words, answering whether gaming counts as a real hobby, so he can show his parents. Plain and direct, with no lecturing and no slang. Can you do that?"
+  },
+  {
+   "who": "author",
+   "text": "Yes to a 200-word cut, but not as an answer on gaming. The post never mentions games, so it can't say whether they count. It can give Theo the tests: no compulsion, accessible, room to improve, identity, relationships. He could apply them himself, including the compulsion test, which parents may ask about. Want that version?"
+  },
+  {
+   "who": "reader",
+   "text": "Yes, send that version, but keep it the author's own account of what made magic a real hobby, with no advice aimed at a teenager. Keep the tests short and concrete, and put room to improve and team relationships first. Drop any moralizing about compulsion. About 200 words, no more.\n\nDEAL"
+  },
+  {
+   "who": "author",
+   "text": "Igor's hobby is magic. He explains why it counts as a real hobby through the attributes he looks for in any hobby.\n\nIt supports mastery. Magic has incredible technical depth, and every few months he learns a new technique or presentation. Igor says the best hobbies let you keep improving, with goals that give you pride when you reach them. Without that, it's easy to get bored once you top out with nothing left to learn.\n\nIt builds relationships. He connects with other magicians to tune his craft, and with strangers for brief moments of smiles and wonder. He can start a conversation, personalize the magic for the audience, and often give a souvenir. When the connection is at its best, the audience takes it home and cherishes it for years.\n\nIt reinforces identity. Magic lets him be a \"Maker of smiles and wonder,\" which is core to who he is.\n\nIt's accessible. All he needs is a coin or a deck of cards, and he can do it anywhere.\n\nHe didn't find it on the first try. Scuba diving needed heavy gear and a dive buddy. Squash and fencing ended with tendinitis in his forearm. Juggling met his criteria but was harder to carry around and gave less intimate connections."
+  }
+ ],
+ "ledger": {
+  "reader": {
+   "gave_up": "Theo's side wanted a direct verdict that gaming counts as a real hobby, and accepted a post offering tests he can apply himself instead.",
+   "held": "Theo's side held to about 200 words in a plain, direct tone, with no lecturing, no advice aimed at teenagers, and no moralizing about compulsion."
+  },
+  "author": {
+   "gave_up": "Igor's side let go of the compulsion test, which it had wanted to keep, and dropped the post's advice and framing in favor of his own account of magic.",
+   "held": "Igor's side did not give way on claiming the post covers gaming, and the final version never says gaming counts and stays within what the post says."
+  }
+ },
+ "drafts": [
+  {
+   "title": "What made magic a real hobby for Igor",
+   "paragraphs": [
+    {
+     "text": "He says the best hobbies let you keep improving. Magic has incredible technical depth, and every few months he learns a new technique or presentation. Without more to learn, it's easy to get bored once you top out.",
+     "from": [
+      "P8",
+      "P18"
+     ]
+    },
+    {
+     "text": "Magic also connects him to people: other magicians who help him tune his craft, and strangers for brief interactions of smiles and wonder. He personalizes the magic for the audience and often gives a souvenir that, at best, they cherish for years.",
+     "from": [
+      "P18",
+      "P20"
+     ]
+    },
+    {
+     "text": "It reinforces who he is. Magic lets him be a \"Maker of smiles and wonder,\" which is core to his identity. It's also accessible: a coin or a deck of cards is all he needs, and he can do it anywhere.",
+     "from": [
+      "P18",
+      "P10"
+     ]
+    },
+    {
+     "text": "He didn't get here on the first try. Scuba diving needed heavy gear and a dive buddy, squash and fencing ended with tendinitis, and juggling was less accessible and harder to connect through.",
+     "from": [
+      "P19",
+      "P20"
+     ]
+    },
+    {
+     "text": "This step is ours, not Igor's: by his first two tests, playing most evenings with four friends and being very good touches improving and relationships. The other two are yours to judge.",
+     "from": [
+      "P5",
+      "P8",
+      "P10"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What made magic a real hobby for Igor",
+   "paragraphs": [
+    {
+     "text": "He says the best hobbies let you keep improving. Magic has incredible technical depth, and every few months he learns a new technique or presentation. Without more to learn, it's easy to get bored once you top out.",
+     "from": [
+      "P8",
+      "P18"
+     ]
+    },
+    {
+     "text": "Magic also connects him to people: other magicians who help him tune his craft, and strangers for brief interactions of smiles and wonder. He personalizes the magic for the audience and often gives a souvenir that, at best, they cherish for years.",
+     "from": [
+      "P18",
+      "P20"
+     ]
+    },
+    {
+     "text": "It reinforces who he is. Magic lets him be a \"Maker of smiles and wonder,\" which is core to his identity. It's also accessible: a coin or a deck of cards is all he needs, and he can do it anywhere.",
+     "from": [
+      "P18",
+      "P10"
+     ]
+    },
+    {
+     "text": "He didn't get here on the first try. Scuba diving took a lot of gear and preparation and a dive buddy, squash and fencing ended with tendinitis, and juggling was less accessible and harder to connect through.",
+     "from": [
+      "P19",
+      "P20"
+     ]
+    },
+    {
+     "text": "This step is ours, not Igor's: by his first two tests, playing most evenings with four friends and being very good touches improving and relationships. The other two are yours to judge.",
+     "from": [
+      "P5",
+      "P8",
+      "P10"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What made magic a real hobby for Igor",
+   "paragraphs": [
+    {
+     "text": "He says the best hobbies let you keep improving. Magic has incredible technical depth, and every few months he learns a new technique or presentation. Without more to learn, it's easy to get bored once you top out.",
+     "from": [
+      "P8",
+      "P18"
+     ]
+    },
+    {
+     "text": "Magic also connects him to people: other magicians who help him tune his craft, and strangers for brief interactions of smiles and wonder. He personalizes the magic for the audience and often gives a souvenir that, at best, they cherish for years.",
+     "from": [
+      "P18",
+      "P20"
+     ]
+    },
+    {
+     "text": "It reinforces who he is. Magic lets him be a \"Maker of smiles and wonder,\" which is core to his identity. It's also accessible: a coin or a deck of cards is all he needs, and he can do it anywhere.",
+     "from": [
+      "P18",
+      "P10"
+     ]
+    },
+    {
+     "text": "He didn't get here on the first try. Scuba diving took a lot of gear and preparation and a dive buddy, squash and fencing ended with tendinitis, and juggling was less accessible and harder to connect through.",
+     "from": [
+      "P19",
+      "P20"
+     ]
+    },
+    {
+     "text": "This step is ours, not Igor's: by his tests for supporting mastery and building relationships, playing most evenings with four friends and being very good touches improving and relationships. The other two are yours to judge.",
+     "from": [
+      "P5",
+      "P8",
+      "P10"
+     ]
+    }
+   ]
+  }
+ ],
+ "reaction": "Partly. Tests are concrete and untpreachy, and the last paragraph links them to Theo's gaming. But it runs about 230 words, still centers Igor's magic, and gives no quotable verdict his parents could take. Theo must argue the case himself.",
+ "checks": [
+  {
+   "sentences": 12,
+   "unsupported": [
+    {
+     "n": 10,
+     "par": 3,
+     "text": "Scuba diving needed heavy gear and a dive buddy, squash and fencing ended with tendinitis, and juggling was less accessible and harder to connect through.",
+     "why": "The post says scuba takes a lot of gear and preparation, but never says the gear is heavy."
+    }
+   ],
+   "misquotes": [],
+   "reader": [
+    11,
+    12
+   ]
+  },
+  {
+   "sentences": 12,
+   "unsupported": [],
+   "misquotes": [],
+   "reader": [
+    11,
+    12
+   ]
+  }
+ ],
+ "second": {
+  "first_draft": [
+   {
+    "n": 10,
+    "par": 3,
+    "text": "Scuba diving needed heavy gear and a dive buddy, squash and fencing ended with tendinitis, and juggling was less accessible and harder to connect through.",
+    "why": "The post says scuba takes a lot of gear and preparation, not that the gear is heavy."
+   }
+  ],
+  "final": [
+   [],
+   []
+  ]
+ },
+ "by_hand": [
+  {
+   "n": 11,
+   "par": 4,
+   "text": "This step is ours, not Igor's: by his first two tests, playing most evenings with four friends and being very good touches improving and relationships.",
+   "why": "In the post the first test is being accessible; improving and people come second and fourth. These are the first two in this version, not his."
+  }
+ ]
+}

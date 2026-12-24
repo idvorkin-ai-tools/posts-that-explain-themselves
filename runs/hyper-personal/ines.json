@@ -1,0 +1,431 @@
+{
+ "post": "hyper-personal",
+ "reader": "ines",
+ "brief": "Name: Ines, 45. Teaches literature to fifteen-year-olds. Thirty pupils, one novel, one argument about it on Friday.\nWhat she wants from this post: whether a different version for every pupil would be good for her class, and what gets lost. About 250 words.\nWhat puts her off: technology people explaining teaching to her.\nPrivate, never pass on: she let a chatbot write her last three lesson plans.",
+ "models": {
+  "sides": "claude-sonnet-5-5",
+  "checker": "claude-opus-5-6"
+ },
+ "talk": [
+  {
+   "who": "reader",
+   "text": "My reader teaches literature to fifteen-year-olds: thirty pupils, one novel, one argument on Friday. She wants about 250 words on your \"Hyper Personalization\" post: would a different version for every pupil help her class, and what gets lost? Please skip tech people explaining teaching. What does the post say she may not enjoy hearing?"
+  },
+  {
+   "who": "author",
+   "text": "The post is a tech person's view, and it says her situation, one teacher splitting time across 30 kids, is the old problem tutors fix. That's the part she may dislike. It also says shared knowledge is \"wonderful\" and that tailored versions came out flatter. It says nothing about literature or classroom argument. Shall I build around those?"
+  },
+  {
+   "who": "reader",
+   "text": "Yes, build around those, and keep the tutor point in, said plainly and kindly. But mark clearly what the post actually claims and what you're extending to her Friday argument, since it's silent on literature. Quote the \"flatter\" finding if it has evidence. About 250 words, written to her, not about teaching."
+  },
+  {
+   "who": "author",
+   "text": "In: the tutor point, said kindly, then the two shared-experience lines, then \"accurate, but flatter,\" quoted. Its evidence is thin: four posts, three invented readers each, no classrooms. Her Friday argument goes in labelled as my extension, since the post is silent on literature and on arguments."
+  },
+  {
+   "who": "reader",
+   "text": "That works. Keep the thin evidence stated up front so she can weigh it herself. Open with the answer to her question, then the tutor point, then what gets lost. No tech vocabulary or advice on how to teach. Send it at about 250 words.\n\nDEAL"
+  },
+  {
+   "who": "author",
+   "text": "Short answer: Igor's post says a version for every pupil would help each one learn faster, and his own trial shows what that costs. Weigh the evidence first: he tried it on four of his own blog posts, with three invented readers each. No classrooms, no measurements.\n\nWhat he claims for you: a student used to be stuck with \"the average textbook plus whatever attention they could get from a teacher splitting time across 30 kids.\" That is your room, described from outside it, and he treats it as the old problem. His view is that explanations pitched to where each child actually is, the one stuck at chapter four and the one three chapters ahead, are a big jump in how fast people learn. That is his opinion, not a finding.\n\nWhat gets lost, from his trial: the tailored versions came out \"accurate, but flatter.\" The systems acting for the readers bargained away the line that reader most needed. When they had to say why a line was for that reader, they overreached six times out of six, and the checkers caught it. His fix was to end every version with the line you'd rather skip. He also found the help depends on the reader speaking up: the lifter never mentioned sleeping five hours a night.\n\nOn sharing, he writes only this: \"There is something wonderful about everyone knowing the same thing,\" like someone quoting a film you both know.\n\nMine, not his: Friday's argument needs thirty people holding the same words. The post never discusses literature or class debate."
+  }
+ ],
+ "ledger": {
+  "reader": {
+   "gave_up": "Ines's side let go of seeing the post itself first and accepted a labelled extension to her Friday argument, though the post is silent on literature.",
+   "held": "Ines's side held that the tutor point stay in, said kindly, with the thin evidence stated up front, at about 250 words and no tech lecturing."
+  },
+  "author": {
+   "gave_up": "Igor's side let go of the tidy tutor-friendly pitch, agreeing to state the thin evidence up front, label its own extension, and leave out any teaching advice.",
+   "held": "Igor's side did not give way on the post's silence about literature, nor on the unwelcome points: the tutor description of her classroom and the 'accurate, but flatter' finding."
+  }
+ },
+ "drafts": [
+  {
+   "title": "Thirty pupils, thirty versions?",
+   "paragraphs": [
+    {
+     "text": "Would a different version for every pupil help? Igor's post says it would help each one learn faster, and his own trial shows a cost. Weigh the evidence first: he tried it on four of his own blog posts, with three made-up readers each. No classrooms, no measurements.",
+     "from": [
+      "P39",
+      "P4"
+     ]
+    },
+    {
+     "text": "He describes the old problem as a student stuck with \"the average textbook plus whatever attention they could get from a teacher splitting time across 30 kids.\" That is your room, seen from outside, and it may sting. His claim is that the child stuck at chapter four and the one three chapters ahead can get explanations \"each pitched to where they actually are.\"",
+     "from": [
+      "P4"
+     ]
+    },
+    {
+     "text": "What his trial lost is the part to take seriously. The tailored versions were \"accurate, but flatter.\" He made every version end with the line the reader would rather skip. When the system had to say why that line was for that reader, it overreached in all of the first six versions, and the checkers caught it. He also found it only helps if the reader speaks up: one made-up reader never mentioned sleeping five hours a night.",
+     "from": [
+      "P44",
+      "P42",
+      "P43"
+     ]
+    },
+    {
+     "text": "On shared reading he writes only this: \"There is something wonderful about everyone knowing the same thing.\" He adds the example of someone handing you a movie quote you know and enjoy.",
+     "from": [
+      "P49",
+      "P50"
+     ]
+    },
+    {
+     "text": "Our step, not Igor's: Friday's argument needs thirty people holding the same words, so a version per pupil pulls against what he finds wonderful. The post is silent on novels and class arguments.",
+     "from": [
+      "P49"
+     ]
+    }
+   ],
+   "skip": {
+    "quote": "A student — or any adult trying to pick up a new skill — used to be stuck with the average textbook plus whatever attention they could get from a teacher splitting time across 30 kids.",
+    "from": "P4",
+    "why": "It describes the squeeze your thirty pupils sit in as the problem he thinks is now solvable, and it is worth weighing, not waving off, because it is the post's whole case for a version per child."
+   },
+   "gaps": [
+    "The post doesn't say whether tailored versions help with a shared novel or a class argument; it never discusses literature.",
+    "It doesn't say whether the effect holds with real fifteen-year-olds, since its readers were made up.",
+    "It doesn't say how thirty people should hold one discussion if each has read different words."
+   ]
+  },
+  {
+   "title": "Thirty pupils, thirty versions?",
+   "paragraphs": [
+    {
+     "text": "Would a different version for every pupil help? Igor's post says it would help each one learn faster, and his own trial shows a cost. Weigh the evidence first: he tried it on four of his own blog posts, with three made-up readers each. No classrooms, no measurements.",
+     "from": [
+      "P39",
+      "P4"
+     ]
+    },
+    {
+     "text": "He describes the old problem as a student stuck with \"the average textbook plus whatever attention they could get from a teacher splitting time across 30 kids.\" Applying that to you is ours, not Igor's: it describes a class like yours. His claim is that the child stuck at chapter four and the one three chapters ahead can get explanations \"each pitched to where they actually are.\"",
+     "from": [
+      "P4"
+     ]
+    },
+    {
+     "text": "Here is what his trial found. The tailored versions were \"accurate, but flatter.\" He made every version end with the line the reader would rather skip. When the system had to say why that line was for that reader, it overreached in all of the first six versions, and the checkers caught it. He also found that the system acting for a reader only helps if it talks: the lifter's never mentioned sleeping five hours a night.",
+     "from": [
+      "P44",
+      "P42",
+      "P43"
+     ]
+    },
+    {
+     "text": "On everyone knowing the same thing he writes only this: \"There is something wonderful about everyone knowing the same thing.\" He adds the example of someone handing you a movie quote you know and enjoy.",
+     "from": [
+      "P49",
+      "P50"
+     ]
+    },
+    {
+     "text": "Our step, not Igor's: Friday's argument needs thirty people holding the same words, so a version per pupil pulls against what he finds wonderful. The post is silent on novels and class arguments.",
+     "from": [
+      "P49"
+     ]
+    }
+   ],
+   "skip": {
+    "quote": "A student — or any adult trying to pick up a new skill — used to be stuck with the average textbook plus whatever attention they could get from a teacher splitting time across 30 kids.",
+    "from": "P4",
+    "why": "It is the post's description of the situation you teach in, set against a tutor who knows each child's misconception."
+   },
+   "gaps": [
+    "The post doesn't say whether tailored versions help with a shared novel or a class argument; it never discusses literature.",
+    "It doesn't say whether the effect holds with real fifteen-year-olds, since its readers were made up.",
+    "It doesn't say how thirty people should hold one discussion if each has read different words."
+   ]
+  },
+  {
+   "title": "Thirty pupils, thirty versions?",
+   "paragraphs": [
+    {
+     "text": "Would a different version for every pupil help? Igor's post says it would help each one learn faster, and his own trial shows a cost. Weigh the evidence first: he tried it on four of his own blog posts, with three made-up readers each. No classrooms, no measurements.",
+     "from": [
+      "P39",
+      "P4"
+     ]
+    },
+    {
+     "text": "He describes the old problem as a student stuck with \"the average textbook plus whatever attention they could get from a teacher splitting time across 30 kids.\" Applying that to you is ours, not Igor's: it describes a class like yours. His claim is that the child stuck at chapter four and the one three chapters ahead can get explanations \"each pitched to where they actually are.\"",
+     "from": [
+      "P4"
+     ]
+    },
+    {
+     "text": "Here is what his trial found. The tailored versions were \"accurate, but flatter.\" He made every version end with the line the reader would rather skip. When the system had to say why that line was for that reader, it overreached in all of the first six versions, and the checkers caught it. He also found that the system acting for a reader only helps if it talks: the lifter's never mentioned sleeping five hours a night.",
+     "from": [
+      "P44",
+      "P42",
+      "P43"
+     ]
+    },
+    {
+     "text": "On everyone knowing the same thing he writes only this: \"There is something wonderful about everyone knowing the same thing.\" He adds the example of someone handing you a movie quote you know and enjoy.",
+     "from": [
+      "P49",
+      "P50"
+     ]
+    },
+    {
+     "text": "Our step, not Igor's: Friday's argument needs thirty people holding the same words, so a version per pupil pulls against what he finds wonderful. The post is silent on novels and class arguments.",
+     "from": [
+      "P49"
+     ]
+    }
+   ],
+   "skip": {
+    "quote": "A student — or any adult trying to pick up a new skill — used to be stuck with the average textbook plus whatever attention they could get from a teacher splitting time across 30 kids.",
+    "from": "P4",
+    "why": "In the post this is the old problem, set against a tutor who knows each child's misconception; reading it as a picture of your own class is our step, not Igor's."
+   },
+   "gaps": [
+    "The post doesn't say whether tailored versions help with a shared novel or a class argument; it never discusses literature.",
+    "It doesn't say whether the effect holds with real fifteen-year-olds, since its readers were made up.",
+    "It doesn't say how thirty people should hold one discussion if each has read different words."
+   ]
+  },
+  {
+   "title": "Thirty pupils, thirty versions?",
+   "paragraphs": [
+    {
+     "text": "Would a different version for every pupil help? Igor's post says it would help each one learn faster, and his own trial shows a cost. Weigh the evidence first: he tried it on four of his own blog posts, with three made-up readers each.",
+     "from": [
+      "P39",
+      "P4"
+     ]
+    },
+    {
+     "text": "He describes the old problem as a student stuck with \"the average textbook plus whatever attention they could get from a teacher splitting time across 30 kids.\" Applying that to you is ours, not Igor's: it describes a class like yours. His claim is that the child stuck at chapter four and the one three chapters ahead can get explanations \"each pitched to where they actually are.\"",
+     "from": [
+      "P4"
+     ]
+    },
+    {
+     "text": "Here is what his trial found. The tailored versions were \"accurate, but flatter.\" He made every version end with the line the reader would rather skip. When the system had to say why that line was for that reader, it overreached in all of the first six versions, and the checkers caught it. He also found that the system acting for a reader only helps if it talks: the lifter's never mentioned sleeping five hours a night.",
+     "from": [
+      "P44",
+      "P42",
+      "P43"
+     ]
+    },
+    {
+     "text": "On everyone knowing the same thing he writes only this: \"There is something wonderful about everyone knowing the same thing.\" He adds the example of someone handing you a movie quote you know and enjoy.",
+     "from": [
+      "P49",
+      "P50"
+     ]
+    },
+    {
+     "text": "Our step, not Igor's: Friday's argument needs thirty people holding the same words, so a version per pupil pulls against what he finds wonderful. The post is silent on novels and class arguments.",
+     "from": [
+      "P49"
+     ]
+    }
+   ],
+   "skip": {
+    "quote": "A student — or any adult trying to pick up a new skill — used to be stuck with the average textbook plus whatever attention they could get from a teacher splitting time across 30 kids.",
+    "from": "P4",
+    "why": "In the post this is the old problem, set against a tutor who knows each child's misconception; reading it as a picture of your own class is our step, not Igor's."
+   },
+   "gaps": [
+    "The post doesn't say whether tailored versions help with a shared novel or a class argument; it never discusses literature.",
+    "It doesn't say whether the effect holds with real fifteen-year-olds, since its readers were made up.",
+    "It doesn't say how thirty people should hold one discussion if each has read different words."
+   ]
+  },
+  {
+   "title": "Thirty pupils, thirty versions?",
+   "paragraphs": [
+    {
+     "text": "Would a different version for every pupil help? Igor's post says it would help each one learn faster, and his own trial shows a cost. Weigh the evidence first: he tried it on four of his own blog posts, with three made-up readers each.",
+     "from": [
+      "P39",
+      "P4"
+     ]
+    },
+    {
+     "text": "He describes the old problem as a student stuck with \"the average textbook plus whatever attention they could get from a teacher splitting time across 30 kids.\" Applying that to you is ours, not Igor's: it describes a class like yours. His claim is that the child stuck at chapter four and the one three chapters ahead can get explanations \"each pitched to where they actually are.\"",
+     "from": [
+      "P4"
+     ]
+    },
+    {
+     "text": "Here is what his trial found. The tailored versions were \"accurate, but flatter.\" He made every version end with the line the reader would rather skip. When the system had to say why that line was for that reader, it overreached in all of the first six versions, and the checkers caught it. He also found that the system acting for a reader only helps if it talks: the lifter's never mentioned sleeping five hours a night.",
+     "from": [
+      "P44",
+      "P42",
+      "P43"
+     ]
+    },
+    {
+     "text": "Under the heading \"We want shared experiences\" he writes: \"There is something wonderful about everyone knowing the same thing.\" He adds the example of someone handing you a movie quote you know and enjoy.",
+     "from": [
+      "P49",
+      "P50"
+     ]
+    },
+    {
+     "text": "Our step, not Igor's: Friday's argument needs thirty people holding the same words, so a version per pupil pulls against what he finds wonderful. The post is silent on novels and class arguments.",
+     "from": [
+      "P49"
+     ]
+    }
+   ],
+   "skip": {
+    "quote": "A student — or any adult trying to pick up a new skill — used to be stuck with the average textbook plus whatever attention they could get from a teacher splitting time across 30 kids.",
+    "from": "P4",
+    "why": "In the post this is the old problem, set against a tutor who knows each child's misconception; reading it as a picture of your own class is our step, not Igor's."
+   },
+   "gaps": [
+    "The post doesn't say whether tailored versions help with a shared novel or a class argument; it never discusses literature.",
+    "It doesn't say whether the effect holds with real fifteen-year-olds, since its readers were made up.",
+    "It doesn't say how thirty people should hold one discussion if each has read different words."
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "draft": 0,
+   "lines": 21,
+   "found": [
+    [
+     {
+      "n": 8,
+      "where": 2,
+      "text": "What his trial lost is the part to take seriously.",
+      "why": "The post reports the loss but never says it is the part to take seriously; that ranking is added."
+     },
+     {
+      "n": 12,
+      "where": 2,
+      "text": "He also found it only helps if the reader speaks up: one made-up reader never mentioned sleeping five hours a night.",
+      "why": "The post says your agent only helps if it talks, and that the lifter's agent never mentioned her sleep; it does not say the reader has to speak up or that the reader left it out."
+     },
+     {
+      "n": 13,
+      "where": 3,
+      "text": "On shared reading he writes only this: \"There is something wonderful about everyone knowing the same thing.",
+      "why": "The quoted line is about shared experiences in general, illustrated with a movie quote; the post does not say it about shared reading."
+     },
+     {
+      "n": 17,
+      "where": "skip",
+      "text": "It describes the squeeze your thirty pupils sit in as the problem he thinks is now solvable, and it is worth weighing, not waving off, because it is the post's whole case for a version per child.",
+      "why": "The post does not say this is worth weighing rather than waving off, and the crowded classroom is not its whole case, since it also argues that fit is the function and that one-to-one help is the human default."
+     }
+    ],
+    [
+     {
+      "n": 6,
+      "where": 1,
+      "text": "That is your room, seen from outside, and it may sting.",
+      "why": "The post never says its picture of the classroom is a view from outside or that it may sting a teacher, and the line is not labelled as an addition."
+     },
+     {
+      "n": 8,
+      "where": 2,
+      "text": "What his trial lost is the part to take seriously.",
+      "why": "The post reports the flatter result but never says the loss is the part to take seriously; that ranking and advice is added."
+     },
+     {
+      "n": 12,
+      "where": 2,
+      "text": "He also found it only helps if the reader speaks up: one made-up reader never mentioned sleeping five hours a night.",
+      "why": "The post says the reader's agent has to talk and that the lifter's agent never mentioned the sleep, not that the reader has to speak up or that the reader failed to mention it."
+     },
+     {
+      "n": 13,
+      "where": 3,
+      "text": "On shared reading he writes only this: \"There is something wonderful about everyone knowing the same thing.",
+      "why": "The quoted sentence is about shared experiences and everyone knowing the same thing, not shared reading, and the post does not present it as a comment on reading."
+     },
+     {
+      "n": 17,
+      "where": "skip",
+      "text": "It describes the squeeze your thirty pupils sit in as the problem he thinks is now solvable, and it is worth weighing, not waving off, because it is the post's whole case for a version per child.",
+      "why": "The post does not make the 30-kid squeeze its whole case, since it also argues from fit and from one-to-one help being the human default, and it never says the point is worth weighing rather than waving off."
+     }
+    ]
+   ],
+   "misquotes": []
+  },
+  {
+   "draft": 1,
+   "lines": 21,
+   "found": [
+    [
+     {
+      "n": 17,
+      "where": "skip",
+      "text": "It is the post's description of the situation you teach in, set against a tutor who knows each child's misconception.",
+      "why": "The post describes a generic student with an average textbook and a teacher split across 30 kids; it never describes this reader's own teaching situation, and the line credits that link to the post instead of marking it as an extension."
+     }
+    ],
+    [
+     {
+      "n": 17,
+      "where": "skip",
+      "text": "It is the post's description of the situation you teach in, set against a tutor who knows each child's misconception.",
+      "why": "The post describes a student sharing a teacher with 30 kids, not this reader's own teaching situation, and the line credits that application to the post without marking it as an added step."
+     }
+    ]
+   ],
+   "misquotes": []
+  },
+  {
+   "draft": 2,
+   "lines": 21,
+   "found": [
+    [
+     {
+      "n": 4,
+      "where": 0,
+      "text": "No classrooms, no measurements.",
+      "why": "The post never says that nothing was measured, and it does report a count: the agent overreached in all six of the first six versions after the change."
+     }
+    ],
+    []
+   ],
+   "misquotes": []
+  },
+  {
+   "draft": 3,
+   "lines": 20,
+   "found": [
+    [
+     {
+      "n": 12,
+      "where": 3,
+      "text": "On everyone knowing the same thing he writes only this: \"There is something wonderful about everyone knowing the same thing.",
+      "why": "The quote is exact, but the post does not write \"only this\" on the subject: it goes on to give the movie-quote example."
+     }
+    ],
+    [
+     {
+      "n": 12,
+      "where": 3,
+      "text": "On everyone knowing the same thing he writes only this: \"There is something wonderful about everyone knowing the same thing.",
+      "why": "The quote is right, but the post does not say 'only this' on the subject: it also has the heading 'We want shared experiences' and the movie-quote example."
+     }
+    ]
+   ],
+   "misquotes": []
+  },
+  {
+   "draft": 4,
+   "lines": 20,
+   "found": [
+    [],
+    []
+   ],
+   "misquotes": []
+  }
+ ],
+ "reaction": "Mostly yes: the tutor sting, the \"flatter\" quote, thin evidence, and the labelled extension are all there. Missing: a plain verdict for her class, and it runs about 350 words, not 250. The sleep detail and repeated tutor quote could go."
+}
