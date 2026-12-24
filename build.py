@@ -214,7 +214,8 @@ def start() -> str:
     m = new[0]["models"]
     body = f"""<header class="hero"><div><h1>Posts that explain themselves</h1>
 <p>What if a blog post could rewrite itself for you, and stay true? Your AI agent would ask, the author’s agent would answer, and they’d haggle over what goes in.</p>
-<p>We tried it on four of <a href="https://idvork.in">Igor’s</a> posts, with twelve made-up readers. You can read every haggle, then the version it produced.</p></div></header>
+<p>We tried it on four of <a href="https://idvork.in">Igor’s</a> posts, with twelve made-up readers. You can read every haggle, then the version it produced.</p>
+<p>These are examples for his post on <a href="https://idvork.in/hyper-personal">hyper-personalization</a>, writing that reshapes itself for each reader.</p></div></header>
 <main><ul class="posts">{tiles}</ul>
 <section><h2>What happened</h2><ul class="learned">
 <li><b>Accurate, but flatter.</b> {bad} of {total} lines in the first drafts said more than the post did. Checkers caught nearly all of them, and they’re fixed. No checker looks for the jokes that went missing.</li>
